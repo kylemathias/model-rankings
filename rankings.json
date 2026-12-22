@@ -1,5 +1,155 @@
 {
   "models": {
+    "meta/muse-ember-1-1-high": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-high": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse ember 1.1 (high)": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-high": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-high": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-high-preview": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-high-beta": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-high-exp": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-high-experimental": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-high-latest": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-high-preview": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-high-beta": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-high-exp": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-high-experimental": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-high-latest": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-high-preview": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-high-beta": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-high-exp": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-high-experimental": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-high-latest": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-high-preview": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-high-beta": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-high-exp": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-high-experimental": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-high-latest": {
+      "int": 34,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
     "minimax/minimax-m4": {
       "int": 43,
       "in": 0.8,
@@ -1110,6 +1260,181 @@
       "cache": 0.2,
       "cacheWrite": 4
     },
+    "anthropic/claude-sonnet-5-6-low": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-low": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude sonnet 5.6 (low, default fallback)": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-low": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-low": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-low-preview": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-low-beta": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-low-exp": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-low-experimental": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-low-latest": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-low-preview": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-low-beta": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-low-exp": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-low-experimental": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-low-latest": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-low-preview": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-low-beta": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-low-exp": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-low-experimental": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-low-latest": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-low-preview": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-low-beta": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-low-exp": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-low-experimental": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-low-latest": {
+      "int": 46,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
     "stepfun/step-5": {
       "int": 36,
       "in": 1,
@@ -1668,6 +1993,181 @@
       "int": 3,
       "in": 0,
       "out": 0
+    },
+    "anthropic/claude-opus-5-6-medium": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-medium": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude opus 5.6 (medium, default fallback)": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-medium": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-medium": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-medium-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-medium-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-medium-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-medium-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-medium-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-medium-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-medium-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-medium-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-medium-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-medium-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-medium-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-medium-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-medium-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-medium-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-medium-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-medium-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-medium-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-medium-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-medium-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-medium-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
     },
     "anthropic/claude-haiku-5-5-high": {
       "int": 26,
@@ -3372,6 +3872,181 @@
       "cache": 0.2,
       "cacheWrite": 5
     },
+    "anthropic/claude-sonnet-5-6": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude sonnet 5.6 (max, default fallback)": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-preview": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-beta": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-exp": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-experimental": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-latest": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-preview": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-beta": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-exp": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-experimental": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-latest": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-preview": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-beta": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-exp": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-experimental": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-latest": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-preview": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-beta": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-exp": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-experimental": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-latest": {
+      "int": 59,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
     "openai/gpt-6-luna-medium": {
       "int": 16,
       "in": 0.1,
@@ -4216,6 +4891,181 @@
       "out": 0.6,
       "cache": 0.025
     },
+    "anthropic/claude-sonnet-5-6-xhigh": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-xhigh": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude sonnet 5.6 (xhigh, default fallback)": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-xhigh": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-xhigh": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-xhigh-preview": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-xhigh-beta": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-xhigh-exp": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-xhigh-experimental": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-xhigh-latest": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-xhigh-preview": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-xhigh-beta": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-xhigh-exp": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-xhigh-experimental": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-xhigh-latest": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-xhigh-preview": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-xhigh-beta": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-xhigh-exp": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-xhigh-experimental": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-xhigh-latest": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-xhigh-preview": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-xhigh-beta": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-xhigh-exp": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-xhigh-experimental": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-xhigh-latest": {
+      "int": 57,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
     "google/gemini-helium-low": {
       "int": 25,
       "in": 1.5,
@@ -4293,6 +5143,181 @@
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
+    },
+    "anthropic/claude-sonnet-5-6-high": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-high": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude sonnet 5.6 (high, default fallback)": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-high": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-high": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-high-preview": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-high-beta": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-high-exp": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-high-experimental": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-high-latest": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-high-preview": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-high-beta": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-high-exp": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-high-experimental": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-high-latest": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-high-preview": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-high-beta": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-high-exp": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-high-experimental": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-high-latest": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-high-preview": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-high-beta": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-high-exp": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-high-experimental": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-high-latest": {
+      "int": 54,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
     },
     "mistral/mistral-5-0-nano": {
       "int": 33,
@@ -4444,82 +5469,257 @@
       "out": 0.3,
       "cache": 0.0125
     },
+    "anthropic/claude-opus-5-6-xhigh": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-xhigh": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude opus 5.6 (xhigh, default fallback)": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-xhigh": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-xhigh": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-xhigh-preview": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-xhigh-beta": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-xhigh-exp": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-xhigh-experimental": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-xhigh-latest": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-xhigh-preview": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-xhigh-beta": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-xhigh-exp": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-xhigh-experimental": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-xhigh-latest": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-xhigh-preview": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-xhigh-beta": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-xhigh-exp": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-xhigh-experimental": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-xhigh-latest": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-xhigh-preview": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-xhigh-beta": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-xhigh-exp": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-xhigh-experimental": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-xhigh-latest": {
+      "int": 62,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
     "meta/muse-glimmer": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "muse-glimmer": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "muse glimmer (high)": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "meta/muse-glimmer-preview": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "meta/muse-glimmer-beta": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "meta/muse-glimmer-exp": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "meta/muse-glimmer-experimental": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "meta/muse-glimmer-latest": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "muse-glimmer-preview": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "muse-glimmer-beta": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "muse-glimmer-exp": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "muse-glimmer-experimental": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "muse-glimmer-latest": {
       "int": 6,
-      "in": 0.3,
-      "out": 1.2,
+      "in": 0.32,
+      "out": 1.35,
       "cache": 0.04
     },
     "anthropic/claude-fable-5-2": {
@@ -4950,7 +6150,7 @@
       "out": 10,
       "cache": 0.2
     },
-    "kimi k3.1 pro": {
+    "kimi k3.1 pro (max)": {
       "int": 43,
       "in": 2,
       "out": 10,
@@ -5090,80 +6290,80 @@
     },
     "reflection/reflection-beam": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection-beam": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "beam 1.0": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection/reflection-beam-preview": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection/reflection-beam-beta": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection/reflection-beam-exp": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection/reflection-beam-experimental": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection/reflection-beam-latest": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection-beam-preview": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection-beam-beta": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection-beam-exp": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection-beam-experimental": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "reflection-beam-latest": {
       "int": 15,
-      "in": 0.4,
-      "out": 1.2,
+      "in": 0.35,
+      "out": 1.1,
       "cache": 0.04
     },
     "openai/gpt-6-luna": {
@@ -5256,6 +6456,156 @@
       "out": 0.5,
       "cache": 0.01,
       "cacheWrite": 0.13
+    },
+    "subquadratic/subq-savant-1-5": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1-5": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq savant 1.5": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1.5": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1.5": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1-5-preview": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1-5-beta": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1-5-exp": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1-5-experimental": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1-5-latest": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1-5-preview": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1-5-beta": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1-5-exp": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1-5-experimental": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1-5-latest": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1.5-preview": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1.5-beta": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1.5-exp": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1.5-experimental": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subquadratic/subq-savant-1.5-latest": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1.5-preview": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1.5-beta": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1.5-exp": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1.5-experimental": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
+    },
+    "subq-savant-1.5-latest": {
+      "int": 37,
+      "in": 0.1,
+      "out": 0.5,
+      "cache": 0.01
     },
     "openai/gpt-6-3-astra-high": {
       "int": 58,
@@ -5434,153 +6784,153 @@
     },
     "inclusionai/ling-3-2-flash": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3-2-flash": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling 3.2 flash": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3.2-flash": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3.2-flash": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-preview": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-beta": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-exp": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-experimental": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-latest": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3-2-flash-preview": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3-2-flash-beta": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3-2-flash-exp": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3-2-flash-experimental": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3-2-flash-latest": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-preview": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-beta": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-exp": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-experimental": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-latest": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3.2-flash-preview": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3.2-flash-beta": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3.2-flash-exp": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3.2-flash-experimental": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "ling-3.2-flash-latest": {
       "int": 29,
-      "in": 0.075,
-      "out": 0.22,
-      "cache": 0.015
+      "in": 0.3,
+      "out": 0.9,
+      "cache": 0.06
     },
     "anthropic/claude-fable-5-2-xhigh": {
       "int": 59,
@@ -6917,6 +8267,181 @@
       "cache": 0.4,
       "cacheWrite": 10
     },
+    "anthropic/claude-opus-5-6-high": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-high": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude opus 5.6 (high, default fallback)": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-high": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-high": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-high-preview": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-high-beta": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-high-exp": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-high-experimental": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-high-latest": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-high-preview": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-high-beta": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-high-exp": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-high-experimental": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-high-latest": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-high-preview": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-high-beta": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-high-exp": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-high-experimental": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-high-latest": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-high-preview": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-high-beta": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-high-exp": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-high-experimental": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-high-latest": {
+      "int": 61,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
     "google/gemini-4-carbon": {
       "int": 55,
       "in": 4,
@@ -7352,6 +8877,81 @@
       "cache": 0.15,
       "cacheWrite": 3
     },
+    "kimi/kimi-k3-2-flash": {
+      "int": 43
+    },
+    "kimi-k3-2-flash": {
+      "int": 43
+    },
+    "kimi k3.2 flash": {
+      "int": 43
+    },
+    "kimi/kimi-k3.2-flash": {
+      "int": 43
+    },
+    "kimi-k3.2-flash": {
+      "int": 43
+    },
+    "kimi/kimi-k3-2-flash-preview": {
+      "int": 43
+    },
+    "kimi/kimi-k3-2-flash-beta": {
+      "int": 43
+    },
+    "kimi/kimi-k3-2-flash-exp": {
+      "int": 43
+    },
+    "kimi/kimi-k3-2-flash-experimental": {
+      "int": 43
+    },
+    "kimi/kimi-k3-2-flash-latest": {
+      "int": 43
+    },
+    "kimi-k3-2-flash-preview": {
+      "int": 43
+    },
+    "kimi-k3-2-flash-beta": {
+      "int": 43
+    },
+    "kimi-k3-2-flash-exp": {
+      "int": 43
+    },
+    "kimi-k3-2-flash-experimental": {
+      "int": 43
+    },
+    "kimi-k3-2-flash-latest": {
+      "int": 43
+    },
+    "kimi/kimi-k3.2-flash-preview": {
+      "int": 43
+    },
+    "kimi/kimi-k3.2-flash-beta": {
+      "int": 43
+    },
+    "kimi/kimi-k3.2-flash-exp": {
+      "int": 43
+    },
+    "kimi/kimi-k3.2-flash-experimental": {
+      "int": 43
+    },
+    "kimi/kimi-k3.2-flash-latest": {
+      "int": 43
+    },
+    "kimi-k3.2-flash-preview": {
+      "int": 43
+    },
+    "kimi-k3.2-flash-beta": {
+      "int": 43
+    },
+    "kimi-k3.2-flash-exp": {
+      "int": 43
+    },
+    "kimi-k3.2-flash-experimental": {
+      "int": 43
+    },
+    "kimi-k3.2-flash-latest": {
+      "int": 43
+    },
     "openai/gpt-6-2-sol": {
       "int": 54,
       "in": 2,
@@ -7526,6 +9126,356 @@
       "out": 10,
       "cache": 0.1,
       "cacheWrite": 2.5
+    },
+    "anthropic/claude-opus-5-6": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude opus 5.6 (max, default fallback)": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-preview": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-beta": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-exp": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-experimental": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-latest": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-preview": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-beta": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-exp": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-experimental": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-latest": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-preview": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-beta": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-exp": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-experimental": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-latest": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-preview": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-beta": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-exp": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-experimental": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-latest": {
+      "int": 65,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-low": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-low": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude opus 5.6 (low, default fallback)": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-low": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-low": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-low-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-low-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-low-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-low-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5-6-low-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-low-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-low-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-low-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-low-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5-6-low-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-low-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-low-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-low-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-low-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "anthropic/claude-opus-5.6-low-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-low-preview": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-low-beta": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-low-exp": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-low-experimental": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
+    },
+    "claude-opus-5.6-low-latest": {
+      "int": 59,
+      "in": 4,
+      "out": 20,
+      "cache": 0.2,
+      "cacheWrite": 5
     },
     "tencent/tencent-hy4-flash": {
       "int": 22,
@@ -8473,6 +10423,181 @@
       "out": 20,
       "cache": 0.2,
       "cacheWrite": 4
+    },
+    "anthropic/claude-sonnet-5-6-medium": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-medium": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude sonnet 5.6 (medium, default fallback)": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-medium": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-medium": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-medium-preview": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-medium-beta": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-medium-exp": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-medium-experimental": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5-6-medium-latest": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-medium-preview": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-medium-beta": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-medium-exp": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-medium-experimental": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5-6-medium-latest": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-medium-preview": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-medium-beta": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-medium-exp": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-medium-experimental": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "anthropic/claude-sonnet-5.6-medium-latest": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-medium-preview": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-medium-beta": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-medium-exp": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-medium-experimental": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
+    },
+    "claude-sonnet-5.6-medium-latest": {
+      "int": 49,
+      "in": 2,
+      "out": 10,
+      "cache": 0.1,
+      "cacheWrite": 2.5
     },
     "anthropic/claude-sonnet-5-5-low": {
       "int": 23,
@@ -11579,6 +13704,156 @@
       "cache": 0.2,
       "cacheWrite": 5
     },
+    "meta/muse-ember-1-1-xhigh": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-xhigh": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse ember 1.1 (xhigh)": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-xhigh": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-xhigh": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-xhigh-preview": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-xhigh-beta": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-xhigh-exp": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-xhigh-experimental": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1-1-xhigh-latest": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-xhigh-preview": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-xhigh-beta": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-xhigh-exp": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-xhigh-experimental": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1-1-xhigh-latest": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-xhigh-preview": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-xhigh-beta": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-xhigh-exp": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-xhigh-experimental": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "meta/muse-ember-1.1-xhigh-latest": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-xhigh-preview": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-xhigh-beta": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-xhigh-exp": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-xhigh-experimental": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
+    "muse-ember-1.1-xhigh-latest": {
+      "int": 35,
+      "in": 0.07,
+      "out": 0.35,
+      "cache": 0.002
+    },
     "google/gemini-4-hydrogen-medium": {
       "int": 36,
       "in": 1.5,
@@ -12543,6 +14818,54 @@
     }
   },
   "fullData": {
+    "meta/muse-ember-1-1-high": {
+      "id": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "name": "Muse Ember 1.1 (High)",
+      "slug": "muse-ember-1-1-high",
+      "release_date": "2026-12-08",
+      "model_creator": {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "name": "Meta",
+        "slug": "meta"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 34,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 44,
+        "artificial_analysis_strategy_and_ops_index": 45,
+        "artificial_analysis_legal_index": 39,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 39,
+        "artificial_analysis_economics_index": 44
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 48.87,
+        "cost_per_task": {
+          "total_cost": 0.063
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.07,
+        "price_1m_output_tokens": 0.35,
+        "price_1m_cache_hit_tokens": 0.002,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 300,
+        "mean_time_to_first_token_seconds": 5.1,
+        "mean_time_to_first_answer_token_seconds": 5.1
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
     "minimax/minimax-m4": {
       "id": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
       "name": "MiniMax-M4 (Max)",
@@ -12583,9 +14906,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 84,
-        "mean_time_to_first_token_seconds": 1.38,
-        "mean_time_to_first_answer_token_seconds": 113.86
+        "mean_output_tokens_per_second": 88,
+        "mean_time_to_first_token_seconds": 1.18,
+        "mean_time_to_first_answer_token_seconds": 109.87
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12631,9 +14954,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 143,
-        "mean_time_to_first_token_seconds": 4.59,
-        "mean_time_to_first_answer_token_seconds": 4.59
+        "mean_output_tokens_per_second": 139,
+        "mean_time_to_first_token_seconds": 4.86,
+        "mean_time_to_first_answer_token_seconds": 4.86
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12679,9 +15002,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 123,
-        "mean_time_to_first_token_seconds": 14.58,
-        "mean_time_to_first_answer_token_seconds": 14.58
+        "mean_output_tokens_per_second": 122,
+        "mean_time_to_first_token_seconds": 13.65,
+        "mean_time_to_first_answer_token_seconds": 13.65
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12727,9 +15050,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 108,
-        "mean_time_to_first_token_seconds": 11.8,
-        "mean_time_to_first_answer_token_seconds": 11.8
+        "mean_output_tokens_per_second": 107,
+        "mean_time_to_first_token_seconds": 12.13,
+        "mean_time_to_first_answer_token_seconds": 12.13
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12775,9 +15098,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 177,
-        "mean_time_to_first_token_seconds": 5.86,
-        "mean_time_to_first_answer_token_seconds": 10.35
+        "mean_output_tokens_per_second": 207,
+        "mean_time_to_first_token_seconds": 6.03,
+        "mean_time_to_first_answer_token_seconds": 10.75
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12823,9 +15146,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 55,
-        "mean_time_to_first_token_seconds": 2.11,
-        "mean_time_to_first_answer_token_seconds": 2.11
+        "mean_output_tokens_per_second": 52,
+        "mean_time_to_first_token_seconds": 2.05,
+        "mean_time_to_first_answer_token_seconds": 2.05
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12871,9 +15194,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 59,
-        "mean_time_to_first_token_seconds": 2.11,
-        "mean_time_to_first_answer_token_seconds": 2.11
+        "mean_output_tokens_per_second": 58,
+        "mean_time_to_first_token_seconds": 2.41,
+        "mean_time_to_first_answer_token_seconds": 2.41
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12919,9 +15242,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 93,
-        "mean_time_to_first_token_seconds": 27.51,
-        "mean_time_to_first_answer_token_seconds": 27.51
+        "mean_output_tokens_per_second": 92,
+        "mean_time_to_first_token_seconds": 27.33,
+        "mean_time_to_first_answer_token_seconds": 27.33
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-sonnet-5-6-low": {
+      "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "slug": "claude-sonnet-5-6-low",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 46,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 58,
+        "artificial_analysis_strategy_and_ops_index": 60,
+        "artificial_analysis_legal_index": 56,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 51,
+        "artificial_analysis_economics_index": 55
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 390.64,
+        "cost_per_task": {
+          "total_cost": 0.56
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 153,
+        "mean_time_to_first_token_seconds": 6.08,
+        "mean_time_to_first_answer_token_seconds": 6.08
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -12967,9 +15338,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 160,
-        "mean_time_to_first_token_seconds": 0.74,
-        "mean_time_to_first_answer_token_seconds": 25.48
+        "mean_output_tokens_per_second": 159,
+        "mean_time_to_first_token_seconds": 0.76,
+        "mean_time_to_first_answer_token_seconds": 23.18
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13015,9 +15386,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 64,
-        "mean_time_to_first_token_seconds": 1.97,
-        "mean_time_to_first_answer_token_seconds": 86.71
+        "mean_output_tokens_per_second": 63,
+        "mean_time_to_first_token_seconds": 1.96,
+        "mean_time_to_first_answer_token_seconds": 86.04
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13063,9 +15434,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 131,
-        "mean_time_to_first_token_seconds": 15.42,
-        "mean_time_to_first_answer_token_seconds": 15.42
+        "mean_output_tokens_per_second": 130,
+        "mean_time_to_first_token_seconds": 14.48,
+        "mean_time_to_first_answer_token_seconds": 14.48
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13111,9 +15482,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 55,
-        "mean_time_to_first_token_seconds": 157.96,
-        "mean_time_to_first_answer_token_seconds": 157.96
+        "mean_output_tokens_per_second": 53,
+        "mean_time_to_first_token_seconds": 149.32,
+        "mean_time_to_first_answer_token_seconds": 149.32
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13159,9 +15530,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 215,
-        "mean_time_to_first_token_seconds": 2.59,
-        "mean_time_to_first_answer_token_seconds": 48.03
+        "mean_output_tokens_per_second": 237,
+        "mean_time_to_first_token_seconds": 0.64,
+        "mean_time_to_first_answer_token_seconds": 4.03
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-opus-5-6-medium": {
+      "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "slug": "claude-opus-5-6-medium",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 59,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 66,
+        "artificial_analysis_strategy_and_ops_index": 68,
+        "artificial_analysis_legal_index": 66,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 64,
+        "artificial_analysis_economics_index": 65
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 1173.36,
+        "cost_per_task": {
+          "total_cost": 1.62
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 124,
+        "mean_time_to_first_token_seconds": 8.64,
+        "mean_time_to_first_answer_token_seconds": 8.64
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13207,9 +15626,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 231,
-        "mean_time_to_first_token_seconds": 18.06,
-        "mean_time_to_first_answer_token_seconds": 18.06
+        "mean_output_tokens_per_second": 225,
+        "mean_time_to_first_token_seconds": 17.81,
+        "mean_time_to_first_answer_token_seconds": 17.81
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13255,9 +15674,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 75,
-        "mean_time_to_first_token_seconds": 8.97,
-        "mean_time_to_first_answer_token_seconds": 8.97
+        "mean_output_tokens_per_second": 67,
+        "mean_time_to_first_token_seconds": 9.58,
+        "mean_time_to_first_answer_token_seconds": 9.58
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13303,9 +15722,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 51,
-        "mean_time_to_first_token_seconds": 4.95,
-        "mean_time_to_first_answer_token_seconds": 28.27
+        "mean_output_tokens_per_second": 49,
+        "mean_time_to_first_token_seconds": 6.21,
+        "mean_time_to_first_answer_token_seconds": 32.04
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13351,9 +15770,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 54,
-        "mean_time_to_first_token_seconds": 42.94,
-        "mean_time_to_first_answer_token_seconds": 42.94
+        "mean_output_tokens_per_second": 53,
+        "mean_time_to_first_token_seconds": 42.56,
+        "mean_time_to_first_answer_token_seconds": 42.56
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13399,9 +15818,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 142,
-        "mean_time_to_first_token_seconds": 10.37,
-        "mean_time_to_first_answer_token_seconds": 10.37
+        "mean_output_tokens_per_second": 139,
+        "mean_time_to_first_token_seconds": 10.69,
+        "mean_time_to_first_answer_token_seconds": 10.69
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13447,9 +15866,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 81,
-        "mean_time_to_first_token_seconds": 34.17,
-        "mean_time_to_first_answer_token_seconds": 34.17
+        "mean_output_tokens_per_second": 75,
+        "mean_time_to_first_token_seconds": 36.43,
+        "mean_time_to_first_answer_token_seconds": 36.43
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13495,9 +15914,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 70,
-        "mean_time_to_first_token_seconds": 39.52,
-        "mean_time_to_first_answer_token_seconds": 39.52
+        "mean_output_tokens_per_second": 69,
+        "mean_time_to_first_token_seconds": 39.01,
+        "mean_time_to_first_answer_token_seconds": 39.01
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13544,8 +15963,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 85,
-        "mean_time_to_first_token_seconds": 2.46,
-        "mean_time_to_first_answer_token_seconds": 7.08
+        "mean_time_to_first_token_seconds": 2.54,
+        "mean_time_to_first_answer_token_seconds": 7.37
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13591,9 +16010,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 128,
-        "mean_time_to_first_token_seconds": 19.49,
-        "mean_time_to_first_answer_token_seconds": 19.49
+        "mean_output_tokens_per_second": 126,
+        "mean_time_to_first_token_seconds": 19.68,
+        "mean_time_to_first_answer_token_seconds": 19.68
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13639,9 +16058,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 248,
-        "mean_time_to_first_token_seconds": 14.15,
-        "mean_time_to_first_answer_token_seconds": 14.15
+        "mean_output_tokens_per_second": 242,
+        "mean_time_to_first_token_seconds": 13.82,
+        "mean_time_to_first_answer_token_seconds": 13.82
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13687,9 +16106,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 181,
-        "mean_time_to_first_token_seconds": 0.95,
-        "mean_time_to_first_answer_token_seconds": 13.17
+        "mean_output_tokens_per_second": 182,
+        "mean_time_to_first_token_seconds": 0.94,
+        "mean_time_to_first_answer_token_seconds": 11.94
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13736,8 +16155,56 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 119,
-        "mean_time_to_first_token_seconds": 350.21,
-        "mean_time_to_first_answer_token_seconds": 350.21
+        "mean_time_to_first_token_seconds": 342.74,
+        "mean_time_to_first_answer_token_seconds": 342.74
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "slug": "claude-sonnet-5-6",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 59,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 67,
+        "artificial_analysis_strategy_and_ops_index": 68,
+        "artificial_analysis_legal_index": 64,
+        "artificial_analysis_healthcare_and_medical_index": 63,
+        "artificial_analysis_engineering_index": 63,
+        "artificial_analysis_economics_index": 64
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 4953.58,
+        "cost_per_task": {
+          "total_cost": 7.89
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 169,
+        "mean_time_to_first_token_seconds": 147.77,
+        "mean_time_to_first_answer_token_seconds": 147.77
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13783,9 +16250,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 130,
-        "mean_time_to_first_token_seconds": 4.75,
-        "mean_time_to_first_answer_token_seconds": 4.75
+        "mean_output_tokens_per_second": 128,
+        "mean_time_to_first_token_seconds": 4.54,
+        "mean_time_to_first_answer_token_seconds": 4.54
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13831,9 +16298,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 114,
-        "mean_time_to_first_token_seconds": 10.79,
-        "mean_time_to_first_answer_token_seconds": 10.79
+        "mean_output_tokens_per_second": 107,
+        "mean_time_to_first_token_seconds": 10.94,
+        "mean_time_to_first_answer_token_seconds": 10.94
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13879,9 +16346,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 241,
-        "mean_time_to_first_token_seconds": 43.65,
-        "mean_time_to_first_answer_token_seconds": 43.65
+        "mean_output_tokens_per_second": 240,
+        "mean_time_to_first_token_seconds": 42.88,
+        "mean_time_to_first_answer_token_seconds": 42.88
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13927,9 +16394,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 228,
-        "mean_time_to_first_token_seconds": 4.62,
-        "mean_time_to_first_answer_token_seconds": 4.62
+        "mean_output_tokens_per_second": 225,
+        "mean_time_to_first_token_seconds": 4.46,
+        "mean_time_to_first_answer_token_seconds": 4.46
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -13975,9 +16442,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 109,
-        "mean_time_to_first_token_seconds": 5.16,
-        "mean_time_to_first_answer_token_seconds": 5.16
+        "mean_output_tokens_per_second": 110,
+        "mean_time_to_first_token_seconds": 4.96,
+        "mean_time_to_first_answer_token_seconds": 4.96
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14023,9 +16490,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 174,
-        "mean_time_to_first_token_seconds": 1.2,
-        "mean_time_to_first_answer_token_seconds": 46.42
+        "mean_output_tokens_per_second": 155,
+        "mean_time_to_first_token_seconds": 1.23,
+        "mean_time_to_first_answer_token_seconds": 48.56
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-sonnet-5-6-xhigh": {
+      "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "slug": "claude-sonnet-5-6-xhigh",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 57,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 65,
+        "artificial_analysis_strategy_and_ops_index": 66,
+        "artificial_analysis_legal_index": 62,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 61,
+        "artificial_analysis_economics_index": 63
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 1862.13,
+        "cost_per_task": {
+          "total_cost": 2.83
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 161,
+        "mean_time_to_first_token_seconds": 42.21,
+        "mean_time_to_first_answer_token_seconds": 42.21
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14071,9 +16586,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 218,
-        "mean_time_to_first_token_seconds": 3.02,
-        "mean_time_to_first_answer_token_seconds": 3.02
+        "mean_output_tokens_per_second": 217,
+        "mean_time_to_first_token_seconds": 3.11,
+        "mean_time_to_first_answer_token_seconds": 3.11
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-sonnet-5-6-high": {
+      "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "slug": "claude-sonnet-5-6-high",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 54,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 63,
+        "artificial_analysis_strategy_and_ops_index": 65,
+        "artificial_analysis_legal_index": 60,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 59,
+        "artificial_analysis_economics_index": 60
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 964.63,
+        "cost_per_task": {
+          "total_cost": 1.42
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 159,
+        "mean_time_to_first_token_seconds": 15.67,
+        "mean_time_to_first_answer_token_seconds": 15.67
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14119,9 +16682,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 316,
-        "mean_time_to_first_token_seconds": 1.04,
-        "mean_time_to_first_answer_token_seconds": 24.94
+        "mean_output_tokens_per_second": 305,
+        "mean_time_to_first_token_seconds": 1,
+        "mean_time_to_first_answer_token_seconds": 23.98
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-opus-5-6-xhigh": {
+      "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "slug": "claude-opus-5-6-xhigh",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 62,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 69,
+        "artificial_analysis_strategy_and_ops_index": 70,
+        "artificial_analysis_legal_index": 68,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 67,
+        "artificial_analysis_economics_index": 67
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 2410.05,
+        "cost_per_task": {
+          "total_cost": 3.48
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 130,
+        "mean_time_to_first_token_seconds": 26.35,
+        "mean_time_to_first_answer_token_seconds": 26.35
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14149,14 +16760,14 @@
         "artificial_analysis_economics_index": 14
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 140.68,
+        "total_cost": 140.24,
         "cost_per_task": {
           "total_cost": 0.17
         }
       },
       "pricing": {
-        "price_1m_input_tokens": 0.3,
-        "price_1m_output_tokens": 1.2,
+        "price_1m_input_tokens": 0.32,
+        "price_1m_output_tokens": 1.35,
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
@@ -14167,9 +16778,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 93,
-        "mean_time_to_first_token_seconds": 1.69,
-        "mean_time_to_first_answer_token_seconds": 12.88
+        "mean_output_tokens_per_second": 100,
+        "mean_time_to_first_token_seconds": 1.49,
+        "mean_time_to_first_answer_token_seconds": 14.68
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14215,9 +16826,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 110,
-        "mean_time_to_first_token_seconds": 238.51,
-        "mean_time_to_first_answer_token_seconds": 238.51
+        "mean_output_tokens_per_second": 108,
+        "mean_time_to_first_token_seconds": 244.28,
+        "mean_time_to_first_answer_token_seconds": 244.28
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14263,9 +16874,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 78,
-        "mean_time_to_first_token_seconds": 54.59,
-        "mean_time_to_first_answer_token_seconds": 54.59
+        "mean_output_tokens_per_second": 70,
+        "mean_time_to_first_token_seconds": 58.93,
+        "mean_time_to_first_answer_token_seconds": 58.93
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14311,9 +16922,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 114,
-        "mean_time_to_first_token_seconds": 1.62,
-        "mean_time_to_first_answer_token_seconds": 1.62
+        "mean_output_tokens_per_second": 116,
+        "mean_time_to_first_token_seconds": 1.48,
+        "mean_time_to_first_answer_token_seconds": 1.48
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14321,7 +16932,7 @@
     },
     "kimi/kimi-k3-1-pro": {
       "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-      "name": "Kimi K3.1 Pro",
+      "name": "Kimi K3.1 Pro (Max)",
       "slug": "kimi-k3-1-pro",
       "release_date": "2026-10-23",
       "model_creator": {
@@ -14359,9 +16970,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 37,
-        "mean_time_to_first_token_seconds": 3.59,
-        "mean_time_to_first_answer_token_seconds": 143.43
+        "mean_output_tokens_per_second": 35,
+        "mean_time_to_first_token_seconds": 3.8,
+        "mean_time_to_first_answer_token_seconds": 143.84
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14389,14 +17000,14 @@
         "artificial_analysis_economics_index": 29
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 271.76,
+        "total_cost": 325.77,
         "cost_per_task": {
-          "total_cost": 0.41
+          "total_cost": 0.5
         }
       },
       "pricing": {
-        "price_1m_input_tokens": 0.4,
-        "price_1m_output_tokens": 1.2,
+        "price_1m_input_tokens": 0.35,
+        "price_1m_output_tokens": 1.1,
         "price_1m_cache_hit_tokens": 0.04,
         "price_1m_cache_write_tokens": null
       },
@@ -14407,9 +17018,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 386,
-        "mean_time_to_first_token_seconds": 0.69,
-        "mean_time_to_first_answer_token_seconds": 4.83
+        "mean_output_tokens_per_second": 403,
+        "mean_time_to_first_token_seconds": 0.73,
+        "mean_time_to_first_answer_token_seconds": 4.49
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14455,9 +17066,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 143,
-        "mean_time_to_first_token_seconds": 61.28,
-        "mean_time_to_first_answer_token_seconds": 61.28
+        "mean_output_tokens_per_second": 140,
+        "mean_time_to_first_token_seconds": 59.51,
+        "mean_time_to_first_answer_token_seconds": 59.51
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "subquadratic/subq-savant-1-5": {
+      "id": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "name": "SubQ Savant 1.5",
+      "slug": "subq-savant-1-5",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "7c56e379-c9f9-4fd7-b075-68f09b95b6c2",
+        "name": "Subquadratic",
+        "slug": "subquadratic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 37,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 55,
+        "artificial_analysis_legal_index": 41,
+        "artificial_analysis_healthcare_and_medical_index": 41,
+        "artificial_analysis_engineering_index": 40,
+        "artificial_analysis_economics_index": 44
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 546.95,
+        "cost_per_task": {
+          "total_cost": 0.91
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.1,
+        "price_1m_output_tokens": 0.5,
+        "price_1m_cache_hit_tokens": 0.01,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 223,
+        "mean_time_to_first_token_seconds": 55.69,
+        "mean_time_to_first_answer_token_seconds": 55.69
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14503,9 +17162,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 57,
-        "mean_time_to_first_token_seconds": 13.15,
-        "mean_time_to_first_answer_token_seconds": 13.15
+        "mean_output_tokens_per_second": 55,
+        "mean_time_to_first_token_seconds": 12.97,
+        "mean_time_to_first_answer_token_seconds": 12.97
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14533,15 +17192,15 @@
         "artificial_analysis_economics_index": 41
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 620.29,
+        "total_cost": 2485.22,
         "cost_per_task": {
-          "total_cost": 1.05
+          "total_cost": 4.2
         }
       },
       "pricing": {
-        "price_1m_input_tokens": 0.075,
-        "price_1m_output_tokens": 0.22,
-        "price_1m_cache_hit_tokens": 0.015,
+        "price_1m_input_tokens": 0.3,
+        "price_1m_output_tokens": 0.9,
+        "price_1m_cache_hit_tokens": 0.06,
         "price_1m_cache_write_tokens": null
       },
       "performance": {
@@ -14551,9 +17210,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 112,
-        "mean_time_to_first_token_seconds": 3.31,
-        "mean_time_to_first_answer_token_seconds": 27.6
+        "mean_output_tokens_per_second": 114,
+        "mean_time_to_first_token_seconds": 3.44,
+        "mean_time_to_first_answer_token_seconds": 26.54
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14600,8 +17259,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 110,
-        "mean_time_to_first_token_seconds": 67.8,
-        "mean_time_to_first_answer_token_seconds": 67.8
+        "mean_time_to_first_token_seconds": 66.73,
+        "mean_time_to_first_answer_token_seconds": 66.73
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14647,9 +17306,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 287,
-        "mean_time_to_first_token_seconds": 10.95,
-        "mean_time_to_first_answer_token_seconds": 10.95
+        "mean_output_tokens_per_second": 284,
+        "mean_time_to_first_token_seconds": 11.66,
+        "mean_time_to_first_answer_token_seconds": 11.66
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14734,9 +17393,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 131,
-        "mean_time_to_first_token_seconds": 54.7,
-        "mean_time_to_first_answer_token_seconds": 54.7
+        "mean_output_tokens_per_second": 132,
+        "mean_time_to_first_token_seconds": 55.11,
+        "mean_time_to_first_answer_token_seconds": 55.11
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14782,9 +17441,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 259,
-        "mean_time_to_first_token_seconds": 170.88,
-        "mean_time_to_first_answer_token_seconds": 170.88
+        "mean_output_tokens_per_second": 256,
+        "mean_time_to_first_token_seconds": 172.15,
+        "mean_time_to_first_answer_token_seconds": 172.15
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14830,9 +17489,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 131,
-        "mean_time_to_first_token_seconds": 9.37,
-        "mean_time_to_first_answer_token_seconds": 9.37
+        "mean_output_tokens_per_second": 130,
+        "mean_time_to_first_token_seconds": 9.07,
+        "mean_time_to_first_answer_token_seconds": 9.07
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14878,9 +17537,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 239,
-        "mean_time_to_first_token_seconds": 1.19,
-        "mean_time_to_first_answer_token_seconds": 28.35
+        "mean_output_tokens_per_second": 232,
+        "mean_time_to_first_token_seconds": 1.03,
+        "mean_time_to_first_answer_token_seconds": 28.2
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14926,9 +17585,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 69,
-        "mean_time_to_first_token_seconds": 3.01,
-        "mean_time_to_first_answer_token_seconds": 3.01
+        "mean_output_tokens_per_second": 68,
+        "mean_time_to_first_token_seconds": 2.82,
+        "mean_time_to_first_answer_token_seconds": 2.82
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -14974,9 +17633,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 185,
-        "mean_time_to_first_token_seconds": 5.63,
-        "mean_time_to_first_answer_token_seconds": 5.63
+        "mean_output_tokens_per_second": 188,
+        "mean_time_to_first_token_seconds": 6.46,
+        "mean_time_to_first_answer_token_seconds": 6.46
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15022,9 +17681,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 57,
-        "mean_time_to_first_token_seconds": 3.14,
-        "mean_time_to_first_answer_token_seconds": 3.14
+        "mean_output_tokens_per_second": 54,
+        "mean_time_to_first_token_seconds": 3.09,
+        "mean_time_to_first_answer_token_seconds": 3.09
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-opus-5-6-high": {
+      "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "slug": "claude-opus-5-6-high",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 61,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 68,
+        "artificial_analysis_strategy_and_ops_index": 69,
+        "artificial_analysis_legal_index": 67,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 66,
+        "artificial_analysis_economics_index": 66
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 1561.21,
+        "cost_per_task": {
+          "total_cost": 2.2
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 130,
+        "mean_time_to_first_token_seconds": 16.18,
+        "mean_time_to_first_answer_token_seconds": 16.18
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15071,8 +17778,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 94,
-        "mean_time_to_first_token_seconds": 63.08,
-        "mean_time_to_first_answer_token_seconds": 63.08
+        "mean_time_to_first_token_seconds": 66.85,
+        "mean_time_to_first_answer_token_seconds": 66.85
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15118,9 +17825,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 242,
-        "mean_time_to_first_token_seconds": 6.54,
-        "mean_time_to_first_answer_token_seconds": 6.54
+        "mean_output_tokens_per_second": 238,
+        "mean_time_to_first_token_seconds": 6.91,
+        "mean_time_to_first_answer_token_seconds": 6.91
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15166,9 +17873,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 142,
-        "mean_time_to_first_token_seconds": 26.91,
-        "mean_time_to_first_answer_token_seconds": 26.91
+        "mean_output_tokens_per_second": 138,
+        "mean_time_to_first_token_seconds": 26.93,
+        "mean_time_to_first_answer_token_seconds": 26.93
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15215,9 +17922,48 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 127,
-        "mean_time_to_first_token_seconds": 27.28,
-        "mean_time_to_first_answer_token_seconds": 27.28
+        "mean_time_to_first_token_seconds": 26.47,
+        "mean_time_to_first_answer_token_seconds": 26.47
       },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "kimi/kimi-k3-2-flash": {
+      "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "name": "Kimi K3.2 Flash",
+      "slug": "kimi-k3-2-flash",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "0a177021-87dd-4250-9a37-f01df196bfe0",
+        "name": "Kimi",
+        "slug": "kimi"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 43,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 53,
+        "artificial_analysis_strategy_and_ops_index": 59,
+        "artificial_analysis_legal_index": 48,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 47,
+        "artificial_analysis_economics_index": 53
+      },
+      "artificial_analysis_intelligence_index_cost": null,
+      "pricing": {
+        "price_1m_input_tokens": null,
+        "price_1m_output_tokens": null,
+        "price_1m_cache_hit_tokens": null,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": null,
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
       "median_end_to_end_response_time_seconds": null
@@ -15262,9 +18008,105 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 68,
-        "mean_time_to_first_token_seconds": 96.65,
-        "mean_time_to_first_answer_token_seconds": 96.65
+        "mean_output_tokens_per_second": 66,
+        "mean_time_to_first_token_seconds": 91.61,
+        "mean_time_to_first_answer_token_seconds": 91.61
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-opus-5-6": {
+      "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "slug": "claude-opus-5-6",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 65,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 70,
+        "artificial_analysis_strategy_and_ops_index": 74,
+        "artificial_analysis_legal_index": 69,
+        "artificial_analysis_healthcare_and_medical_index": 70,
+        "artificial_analysis_engineering_index": 69,
+        "artificial_analysis_economics_index": 69
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 7844.13,
+        "cost_per_task": {
+          "total_cost": 11.56
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 127,
+        "mean_time_to_first_token_seconds": 126.06,
+        "mean_time_to_first_answer_token_seconds": 126.06
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-opus-5-6-low": {
+      "id": "a4420f12-6102-455f-a699-d3fd4487be86",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "slug": "claude-opus-5-6-low",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 59,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 64,
+        "artificial_analysis_strategy_and_ops_index": 66,
+        "artificial_analysis_legal_index": 65,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 64,
+        "artificial_analysis_economics_index": 63
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 1029.64,
+        "cost_per_task": {
+          "total_cost": 1.44
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 4,
+        "price_1m_output_tokens": 20,
+        "price_1m_cache_hit_tokens": 0.2,
+        "price_1m_cache_write_tokens": 5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 123,
+        "mean_time_to_first_token_seconds": 8.13,
+        "mean_time_to_first_answer_token_seconds": 8.13
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15310,9 +18152,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 122,
-        "mean_time_to_first_token_seconds": 3.66,
-        "mean_time_to_first_answer_token_seconds": 33.03
+        "mean_output_tokens_per_second": 121,
+        "mean_time_to_first_token_seconds": 3.6,
+        "mean_time_to_first_answer_token_seconds": 33.69
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15358,9 +18200,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 65,
-        "mean_time_to_first_token_seconds": 1.73,
-        "mean_time_to_first_answer_token_seconds": 1.73
+        "mean_output_tokens_per_second": 64,
+        "mean_time_to_first_token_seconds": 1.62,
+        "mean_time_to_first_answer_token_seconds": 1.62
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15406,9 +18248,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 225,
-        "mean_time_to_first_token_seconds": 2.63,
-        "mean_time_to_first_answer_token_seconds": 2.63
+        "mean_output_tokens_per_second": 220,
+        "mean_time_to_first_token_seconds": 2.67,
+        "mean_time_to_first_answer_token_seconds": 2.67
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15454,9 +18296,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 229,
-        "mean_time_to_first_token_seconds": 9.45,
-        "mean_time_to_first_answer_token_seconds": 9.45
+        "mean_output_tokens_per_second": 227,
+        "mean_time_to_first_token_seconds": 9.46,
+        "mean_time_to_first_answer_token_seconds": 9.46
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15503,8 +18345,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 61,
-        "mean_time_to_first_token_seconds": 208,
-        "mean_time_to_first_answer_token_seconds": 208
+        "mean_time_to_first_token_seconds": 181.15,
+        "mean_time_to_first_answer_token_seconds": 181.15
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15551,8 +18393,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 153,
-        "mean_time_to_first_token_seconds": 249.88,
-        "mean_time_to_first_answer_token_seconds": 249.88
+        "mean_time_to_first_token_seconds": 234.49,
+        "mean_time_to_first_answer_token_seconds": 234.49
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15598,9 +18440,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 78,
-        "mean_time_to_first_token_seconds": 6.84,
-        "mean_time_to_first_answer_token_seconds": 6.84
+        "mean_output_tokens_per_second": 80,
+        "mean_time_to_first_token_seconds": 7.73,
+        "mean_time_to_first_answer_token_seconds": 7.73
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "anthropic/claude-sonnet-5-6-medium": {
+      "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "slug": "claude-sonnet-5-6-medium",
+      "release_date": "2026-12-21",
+      "model_creator": {
+        "id": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
+        "name": "Anthropic",
+        "slug": "anthropic"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 49,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 59,
+        "artificial_analysis_strategy_and_ops_index": 61,
+        "artificial_analysis_legal_index": 57,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 54,
+        "artificial_analysis_economics_index": 57
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 509.91,
+        "cost_per_task": {
+          "total_cost": 0.74
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 2,
+        "price_1m_output_tokens": 10,
+        "price_1m_cache_hit_tokens": 0.1,
+        "price_1m_cache_write_tokens": 2.5
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 155,
+        "mean_time_to_first_token_seconds": 8.87,
+        "mean_time_to_first_answer_token_seconds": 8.87
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15646,9 +18536,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 133,
-        "mean_time_to_first_token_seconds": 2.6,
-        "mean_time_to_first_answer_token_seconds": 2.6
+        "mean_output_tokens_per_second": 132,
+        "mean_time_to_first_token_seconds": 3.12,
+        "mean_time_to_first_answer_token_seconds": 3.12
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15694,9 +18584,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 121,
-        "mean_time_to_first_token_seconds": 1.94,
-        "mean_time_to_first_answer_token_seconds": 1.94
+        "mean_output_tokens_per_second": 120,
+        "mean_time_to_first_token_seconds": 1.96,
+        "mean_time_to_first_answer_token_seconds": 1.96
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15742,9 +18632,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 56,
-        "mean_time_to_first_token_seconds": 5.49,
-        "mean_time_to_first_answer_token_seconds": 5.49
+        "mean_output_tokens_per_second": 57,
+        "mean_time_to_first_token_seconds": 5.45,
+        "mean_time_to_first_answer_token_seconds": 5.45
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15790,9 +18680,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 246,
-        "mean_time_to_first_token_seconds": 1.9,
-        "mean_time_to_first_answer_token_seconds": 20.64
+        "mean_output_tokens_per_second": 251,
+        "mean_time_to_first_token_seconds": 1.77,
+        "mean_time_to_first_answer_token_seconds": 20.89
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15839,8 +18729,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 59,
-        "mean_time_to_first_token_seconds": 2.77,
-        "mean_time_to_first_answer_token_seconds": 2.77
+        "mean_time_to_first_token_seconds": 2.72,
+        "mean_time_to_first_answer_token_seconds": 2.72
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15886,9 +18776,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 69,
-        "mean_time_to_first_token_seconds": 11.82,
-        "mean_time_to_first_answer_token_seconds": 11.82
+        "mean_output_tokens_per_second": 68,
+        "mean_time_to_first_token_seconds": 11.42,
+        "mean_time_to_first_answer_token_seconds": 11.42
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15934,9 +18824,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 110,
-        "mean_time_to_first_token_seconds": 10.48,
-        "mean_time_to_first_answer_token_seconds": 10.48
+        "mean_output_tokens_per_second": 109,
+        "mean_time_to_first_token_seconds": 9.95,
+        "mean_time_to_first_answer_token_seconds": 9.95
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15982,9 +18872,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 349,
-        "mean_time_to_first_token_seconds": 17.13,
-        "mean_time_to_first_answer_token_seconds": 17.13
+        "mean_output_tokens_per_second": 342,
+        "mean_time_to_first_token_seconds": 17.45,
+        "mean_time_to_first_answer_token_seconds": 17.45
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16030,9 +18920,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 98,
-        "mean_time_to_first_token_seconds": 2.61,
-        "mean_time_to_first_answer_token_seconds": 61.98
+        "mean_output_tokens_per_second": 99,
+        "mean_time_to_first_token_seconds": 2.63,
+        "mean_time_to_first_answer_token_seconds": 62.31
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16078,7 +18968,7 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 83,
+        "mean_output_tokens_per_second": 80,
         "mean_time_to_first_token_seconds": 2.54,
         "mean_time_to_first_answer_token_seconds": 2.54
       },
@@ -16126,9 +19016,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 98,
-        "mean_time_to_first_token_seconds": 3.22,
-        "mean_time_to_first_answer_token_seconds": 52.45
+        "mean_output_tokens_per_second": 99,
+        "mean_time_to_first_token_seconds": 4.65,
+        "mean_time_to_first_answer_token_seconds": 51.33
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16174,9 +19064,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 212,
-        "mean_time_to_first_token_seconds": 36.43,
-        "mean_time_to_first_answer_token_seconds": 36.43
+        "mean_output_tokens_per_second": 223,
+        "mean_time_to_first_token_seconds": 37.1,
+        "mean_time_to_first_answer_token_seconds": 37.1
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16222,9 +19112,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 197,
-        "mean_time_to_first_token_seconds": 13.81,
-        "mean_time_to_first_answer_token_seconds": 13.81
+        "mean_output_tokens_per_second": 196,
+        "mean_time_to_first_token_seconds": 12.82,
+        "mean_time_to_first_answer_token_seconds": 12.82
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16271,8 +19161,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 101,
-        "mean_time_to_first_token_seconds": 2.64,
-        "mean_time_to_first_answer_token_seconds": 39.54
+        "mean_time_to_first_token_seconds": 2.63,
+        "mean_time_to_first_answer_token_seconds": 40.17
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16318,9 +19208,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 113,
-        "mean_time_to_first_token_seconds": 68.77,
-        "mean_time_to_first_answer_token_seconds": 68.77
+        "mean_output_tokens_per_second": 111,
+        "mean_time_to_first_token_seconds": 67.2,
+        "mean_time_to_first_answer_token_seconds": 67.2
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16367,8 +19257,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 379,
-        "mean_time_to_first_token_seconds": 0.72,
-        "mean_time_to_first_answer_token_seconds": 7.76
+        "mean_time_to_first_token_seconds": 0.63,
+        "mean_time_to_first_answer_token_seconds": 7.18
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16414,9 +19304,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 146,
-        "mean_time_to_first_token_seconds": 0.79,
-        "mean_time_to_first_answer_token_seconds": 32.99
+        "mean_output_tokens_per_second": 150,
+        "mean_time_to_first_token_seconds": 0.76,
+        "mean_time_to_first_answer_token_seconds": 31.42
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16461,7 +19351,11 @@
         "median_time_to_first_answer_token_seconds": null,
         "median_end_to_end_response_time_seconds": null
       },
-      "performance_v3": null,
+      "performance_v3": {
+        "mean_output_tokens_per_second": 195,
+        "mean_time_to_first_token_seconds": 0.64,
+        "mean_time_to_first_answer_token_seconds": 14.97
+      },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
       "median_end_to_end_response_time_seconds": null
@@ -16507,8 +19401,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 59,
-        "mean_time_to_first_token_seconds": 37.26,
-        "mean_time_to_first_answer_token_seconds": 37.26
+        "mean_time_to_first_token_seconds": 35.38,
+        "mean_time_to_first_answer_token_seconds": 35.38
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16570,7 +19464,7 @@
         "artificial_analysis_finance_and_accounting_index": 64,
         "artificial_analysis_strategy_and_ops_index": 66,
         "artificial_analysis_legal_index": 63,
-        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_healthcare_and_medical_index": 59,
         "artificial_analysis_engineering_index": 59,
         "artificial_analysis_economics_index": 62
       },
@@ -16593,9 +19487,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 243,
-        "mean_time_to_first_token_seconds": 26.23,
-        "mean_time_to_first_answer_token_seconds": 26.23
+        "mean_output_tokens_per_second": 240,
+        "mean_time_to_first_token_seconds": 25.39,
+        "mean_time_to_first_answer_token_seconds": 25.39
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16641,9 +19535,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 59,
-        "mean_time_to_first_token_seconds": 12.1,
-        "mean_time_to_first_answer_token_seconds": 12.1
+        "mean_output_tokens_per_second": 60,
+        "mean_time_to_first_token_seconds": 11.29,
+        "mean_time_to_first_answer_token_seconds": 11.29
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16689,9 +19583,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 114,
-        "mean_time_to_first_token_seconds": 2.11,
-        "mean_time_to_first_answer_token_seconds": 32.72
+        "mean_output_tokens_per_second": 112,
+        "mean_time_to_first_token_seconds": 2.18,
+        "mean_time_to_first_answer_token_seconds": 35.78
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16737,9 +19631,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 111,
-        "mean_time_to_first_token_seconds": 13.18,
-        "mean_time_to_first_answer_token_seconds": 13.18
+        "mean_output_tokens_per_second": 110,
+        "mean_time_to_first_token_seconds": 13.49,
+        "mean_time_to_first_answer_token_seconds": 13.49
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "meta/muse-ember-1-1-xhigh": {
+      "id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+      "name": "Muse Ember 1.1 (Xhigh)",
+      "slug": "muse-ember-1-1-xhigh",
+      "release_date": "2026-12-08",
+      "model_creator": {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "name": "Meta",
+        "slug": "meta"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 35,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 46,
+        "artificial_analysis_strategy_and_ops_index": 45,
+        "artificial_analysis_legal_index": 40,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 41,
+        "artificial_analysis_economics_index": 45
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 61.38,
+        "cost_per_task": {
+          "total_cost": 0.0733
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 0.07,
+        "price_1m_output_tokens": 0.35,
+        "price_1m_cache_hit_tokens": 0.002,
+        "price_1m_cache_write_tokens": null
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 296,
+        "mean_time_to_first_token_seconds": 8.12,
+        "mean_time_to_first_answer_token_seconds": 8.12
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16785,9 +19727,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 199,
-        "mean_time_to_first_token_seconds": 9.57,
-        "mean_time_to_first_answer_token_seconds": 9.57
+        "mean_output_tokens_per_second": 202,
+        "mean_time_to_first_token_seconds": 10.02,
+        "mean_time_to_first_answer_token_seconds": 10.02
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16833,9 +19775,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 80,
-        "mean_time_to_first_token_seconds": 1.35,
-        "mean_time_to_first_answer_token_seconds": 30.52
+        "mean_output_tokens_per_second": 86,
+        "mean_time_to_first_token_seconds": 1.17,
+        "mean_time_to_first_answer_token_seconds": 29.57
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16881,9 +19823,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 221,
-        "mean_time_to_first_token_seconds": 1.02,
-        "mean_time_to_first_answer_token_seconds": 28.59
+        "mean_output_tokens_per_second": 251,
+        "mean_time_to_first_token_seconds": 0.96,
+        "mean_time_to_first_answer_token_seconds": 22.42
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16930,8 +19872,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 109,
-        "mean_time_to_first_token_seconds": 23.97,
-        "mean_time_to_first_answer_token_seconds": 23.97
+        "mean_time_to_first_token_seconds": 24,
+        "mean_time_to_first_answer_token_seconds": 24
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16978,8 +19920,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 101,
-        "mean_time_to_first_token_seconds": 2.78,
-        "mean_time_to_first_answer_token_seconds": 36.73
+        "mean_time_to_first_token_seconds": 2.76,
+        "mean_time_to_first_answer_token_seconds": 36.09
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17025,9 +19967,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 110,
-        "mean_time_to_first_token_seconds": 22.41,
-        "mean_time_to_first_answer_token_seconds": 22.41
+        "mean_output_tokens_per_second": 108,
+        "mean_time_to_first_token_seconds": 23.08,
+        "mean_time_to_first_answer_token_seconds": 23.08
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17073,9 +20015,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 88,
-        "mean_time_to_first_token_seconds": 3.71,
-        "mean_time_to_first_answer_token_seconds": 72.66
+        "mean_output_tokens_per_second": 86,
+        "mean_time_to_first_token_seconds": 3.74,
+        "mean_time_to_first_answer_token_seconds": 72.03
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17121,23 +20063,23 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 106,
-        "mean_time_to_first_token_seconds": 24.44,
-        "mean_time_to_first_answer_token_seconds": 24.44
+        "mean_output_tokens_per_second": 100,
+        "mean_time_to_first_token_seconds": 25.3,
+        "mean_time_to_first_answer_token_seconds": 25.3
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
       "median_end_to_end_response_time_seconds": null
     }
   },
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "Artificial Analysis API",
   "attribution": "Rankings provided by Artificial Analysis (https://artificialanalysis.ai/). Please attribute per their terms.",
-  "count": 96,
+  "count": 110,
   "metadata": {
-    "total_models": 812,
-    "compact_entries": 1931,
-    "full_data_entries": 96,
+    "total_models": 827,
+    "compact_entries": 2281,
+    "full_data_entries": 110,
     "endpoint": "/api/v2/language/models/free",
     "tier": "free",
     "intelligence_index_version": 5.1,
