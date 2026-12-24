@@ -1436,79 +1436,79 @@
       "cacheWrite": 2.5
     },
     "stepfun/step-5": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "step-5": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "step 5": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "stepfun/step-5-preview": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "stepfun/step-5-beta": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "stepfun/step-5-exp": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "stepfun/step-5-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "stepfun/step-5-latest": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "step-5-preview": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "step-5-beta": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "step-5-exp": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "step-5-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
     },
     "step-5-latest": {
-      "int": 36,
+      "int": 37,
       "in": 1,
       "out": 2.7,
       "cache": 0.1
@@ -2989,151 +2989,151 @@
       "cacheWrite": 2.5
     },
     "xai/grok-4-7-high": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4-7-high": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok 4.7 (high)": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4.7-high": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4.7-high": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4-7-high-preview": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4-7-high-beta": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4-7-high-exp": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4-7-high-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4-7-high-latest": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4-7-high-preview": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4-7-high-beta": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4-7-high-exp": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4-7-high-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4-7-high-latest": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4.7-high-preview": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4.7-high-beta": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4.7-high-exp": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4.7-high-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "xai/grok-4.7-high-latest": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4.7-high-preview": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4.7-high-beta": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4.7-high-exp": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4.7-high-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
     },
     "grok-4.7-high-latest": {
-      "int": 33,
+      "int": 34,
       "in": 2,
       "out": 6,
       "cache": 0.5
@@ -4139,82 +4139,257 @@
       "cacheWrite": 0.13
     },
     "meta/muse-wonder-high": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "muse-wonder-high": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "muse wonder (high)": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "meta/muse-wonder-high-preview": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "meta/muse-wonder-high-beta": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "meta/muse-wonder-high-exp": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "meta/muse-wonder-high-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "meta/muse-wonder-high-latest": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "muse-wonder-high-preview": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "muse-wonder-high-beta": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "muse-wonder-high-exp": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "muse-wonder-high-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
     },
     "muse-wonder-high-latest": {
-      "int": 36,
+      "int": 37,
       "in": 4,
       "out": 20,
       "cache": 0.2
+    },
+    "openai/gpt-6-3-astra-persistent": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6-3-astra-persistent": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6.3 astra (persistent)": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6.3-astra-persistent": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6.3-astra-persistent": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6-3-astra-persistent-preview": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6-3-astra-persistent-beta": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6-3-astra-persistent-exp": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6-3-astra-persistent-experimental": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6-3-astra-persistent-latest": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6-3-astra-persistent-preview": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6-3-astra-persistent-beta": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6-3-astra-persistent-exp": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6-3-astra-persistent-experimental": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6-3-astra-persistent-latest": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6.3-astra-persistent-preview": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6.3-astra-persistent-beta": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6.3-astra-persistent-exp": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6.3-astra-persistent-experimental": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "openai/gpt-6.3-astra-persistent-latest": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6.3-astra-persistent-preview": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6.3-astra-persistent-beta": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6.3-astra-persistent-exp": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6.3-astra-persistent-experimental": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
+    },
+    "gpt-6.3-astra-persistent-latest": {
+      "int": 61,
+      "in": 8,
+      "out": 40,
+      "cache": 0.4,
+      "cacheWrite": 10
     },
     "anthropic/claude-haiku-5-5-xhigh": {
       "int": 31,
@@ -5320,151 +5495,151 @@
       "cacheWrite": 2.5
     },
     "mistral/mistral-5-0-nano": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5-0-nano": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral 5 nano (max)": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5.0-nano": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5.0-nano": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5-0-nano-preview": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5-0-nano-beta": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5-0-nano-exp": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5-0-nano-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5-0-nano-latest": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5-0-nano-preview": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5-0-nano-beta": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5-0-nano-exp": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5-0-nano-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5-0-nano-latest": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5.0-nano-preview": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5.0-nano-beta": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5.0-nano-exp": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5.0-nano-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral/mistral-5.0-nano-latest": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5.0-nano-preview": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5.0-nano-beta": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5.0-nano-exp": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5.0-nano-experimental": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
     },
     "mistral-5.0-nano-latest": {
-      "int": 33,
+      "int": 34,
       "in": 0.1,
       "out": 0.3,
       "cache": 0.0125
@@ -6458,151 +6633,151 @@
       "cacheWrite": 0.13
     },
     "subquadratic/subq-savant-1-5": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1-5": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq savant 1.5": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1.5": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1.5": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1-5-preview": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1-5-beta": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1-5-exp": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1-5-experimental": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1-5-latest": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1-5-preview": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1-5-beta": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1-5-exp": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1-5-experimental": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1-5-latest": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1.5-preview": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1.5-beta": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1.5-exp": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1.5-experimental": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subquadratic/subq-savant-1.5-latest": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1.5-preview": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1.5-beta": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1.5-exp": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1.5-experimental": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
     },
     "subq-savant-1.5-latest": {
-      "int": 37,
+      "int": 38,
       "in": 0.1,
       "out": 0.5,
       "cache": 0.01
@@ -6783,151 +6958,151 @@
       "cacheWrite": 10
     },
     "inclusionai/ling-3-2-flash": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3-2-flash": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling 3.2 flash": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3.2-flash": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3.2-flash": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-preview": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-beta": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-exp": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-experimental": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3-2-flash-latest": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3-2-flash-preview": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3-2-flash-beta": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3-2-flash-exp": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3-2-flash-experimental": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3-2-flash-latest": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-preview": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-beta": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-exp": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-experimental": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "inclusionai/ling-3.2-flash-latest": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3.2-flash-preview": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3.2-flash-beta": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3.2-flash-exp": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3.2-flash-experimental": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
     },
     "ling-3.2-flash-latest": {
-      "int": 29,
+      "int": 30,
       "in": 0.3,
       "out": 0.9,
       "cache": 0.06
@@ -7765,151 +7940,151 @@
       "cacheWrite": 0.13
     },
     "deepseek/deepseek-v4-1-flash": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek v4.1 flash 1214 (max)": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-preview": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-beta": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-exp": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-experimental": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-latest": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-preview": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-beta": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-exp": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-experimental": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-latest": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-preview": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-beta": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-exp": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-experimental": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-latest": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-preview": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-beta": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-exp": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-experimental": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-latest": {
-      "int": 38,
+      "int": 40,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
@@ -8953,175 +9128,175 @@
       "cacheWrite": 3
     },
     "kimi/kimi-k3-2-flash": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3-2-flash": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi k3.2 flash (max)": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3.2-flash": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3.2-flash": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3-2-flash-preview": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3-2-flash-beta": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3-2-flash-exp": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3-2-flash-experimental": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3-2-flash-latest": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3-2-flash-preview": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3-2-flash-beta": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3-2-flash-exp": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3-2-flash-experimental": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3-2-flash-latest": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3.2-flash-preview": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3.2-flash-beta": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3.2-flash-exp": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3.2-flash-experimental": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi/kimi-k3.2-flash-latest": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3.2-flash-preview": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3.2-flash-beta": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3.2-flash-exp": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3.2-flash-experimental": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
       "cacheWrite": 0.6
     },
     "kimi-k3.2-flash-latest": {
-      "int": 43,
+      "int": 44,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006,
@@ -12288,79 +12463,79 @@
       "cache": 0.015
     },
     "google/gemini-4-hydrogen": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "gemini-4-hydrogen": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "gemini 4 hydrogen (xhigh)": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "google/gemini-4-hydrogen-preview": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "google/gemini-4-hydrogen-beta": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "google/gemini-4-hydrogen-exp": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "google/gemini-4-hydrogen-experimental": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "google/gemini-4-hydrogen-latest": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "gemini-4-hydrogen-preview": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "gemini-4-hydrogen-beta": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "gemini-4-hydrogen-exp": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "gemini-4-hydrogen-experimental": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
     },
     "gemini-4-hydrogen-latest": {
-      "int": 50,
+      "int": 51,
       "in": 1.5,
       "out": 7.5,
       "cache": 0.075
@@ -12997,151 +13172,151 @@
       "cache": 0.03
     },
     "deepseek/deepseek-v4-1-flash-1214-high": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-1214-high": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek v4.1 flash 1214 (high)": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-1214-high": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-1214-high": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-1214-high-preview": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-1214-high-beta": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-1214-high-exp": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-1214-high-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4-1-flash-1214-high-latest": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-1214-high-preview": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-1214-high-beta": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-1214-high-exp": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-1214-high-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4-1-flash-1214-high-latest": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-1214-high-preview": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-1214-high-beta": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-1214-high-exp": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-1214-high-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek/deepseek-v4.1-flash-1214-high-latest": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-1214-high-preview": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-1214-high-beta": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-1214-high-exp": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-1214-high-experimental": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
     },
     "deepseek-v4.1-flash-1214-high-latest": {
-      "int": 36,
+      "int": 37,
       "in": 0.3,
       "out": 1.2,
       "cache": 0.006
@@ -13880,151 +14055,151 @@
       "cacheWrite": 5
     },
     "meta/muse-ember-1-1-xhigh": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1-1-xhigh": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse ember 1.1 (xhigh)": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1.1-xhigh": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1.1-xhigh": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1-1-xhigh-preview": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1-1-xhigh-beta": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1-1-xhigh-exp": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1-1-xhigh-experimental": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1-1-xhigh-latest": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1-1-xhigh-preview": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1-1-xhigh-beta": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1-1-xhigh-exp": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1-1-xhigh-experimental": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1-1-xhigh-latest": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1.1-xhigh-preview": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1.1-xhigh-beta": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1.1-xhigh-exp": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1.1-xhigh-experimental": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "meta/muse-ember-1.1-xhigh-latest": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1.1-xhigh-preview": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1.1-xhigh-beta": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1.1-xhigh-exp": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1.1-xhigh-experimental": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
     },
     "muse-ember-1.1-xhigh-latest": {
-      "int": 35,
+      "int": 36,
       "in": 0.07,
       "out": 0.35,
       "cache": 0.002
@@ -14108,79 +14283,79 @@
       "cache": 0.075
     },
     "minimax/minimax-m4-low": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax-m4-low": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax-m4 (low)": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax/minimax-m4-low-preview": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax/minimax-m4-low-beta": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax/minimax-m4-low-exp": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax/minimax-m4-low-experimental": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax/minimax-m4-low-latest": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax-m4-low-preview": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax-m4-low-beta": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax-m4-low-exp": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax-m4-low-experimental": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
     },
     "minimax-m4-low-latest": {
-      "int": 37,
+      "int": 38,
       "in": 0.8,
       "out": 3.1,
       "cache": 0.05
@@ -15015,9 +15190,9 @@
         "artificial_analysis_economics_index": 44
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 48.87,
+        "total_cost": 50.25,
         "cost_per_task": {
-          "total_cost": 0.063
+          "total_cost": 0.066
         }
       },
       "pricing": {
@@ -15033,9 +15208,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 294,
-        "mean_time_to_first_token_seconds": 6.07,
-        "mean_time_to_first_answer_token_seconds": 6.07
+        "mean_output_tokens_per_second": 281,
+        "mean_time_to_first_token_seconds": 6.72,
+        "mean_time_to_first_answer_token_seconds": 6.72
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15059,13 +15234,13 @@
         "artificial_analysis_strategy_and_ops_index": 56,
         "artificial_analysis_legal_index": 46,
         "artificial_analysis_healthcare_and_medical_index": 46,
-        "artificial_analysis_engineering_index": 46,
+        "artificial_analysis_engineering_index": 47,
         "artificial_analysis_economics_index": 51
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1292.45,
+        "total_cost": 1236.09,
         "cost_per_task": {
-          "total_cost": 1.91
+          "total_cost": 1.8
         }
       },
       "pricing": {
@@ -15081,9 +15256,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 91,
-        "mean_time_to_first_token_seconds": 1.11,
-        "mean_time_to_first_answer_token_seconds": 110.4
+        "mean_output_tokens_per_second": 95,
+        "mean_time_to_first_token_seconds": 1.14,
+        "mean_time_to_first_answer_token_seconds": 113.72
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15129,9 +15304,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 138,
-        "mean_time_to_first_token_seconds": 5.79,
-        "mean_time_to_first_answer_token_seconds": 5.79
+        "mean_output_tokens_per_second": 140,
+        "mean_time_to_first_token_seconds": 5.91,
+        "mean_time_to_first_answer_token_seconds": 5.91
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15178,8 +15353,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 124,
-        "mean_time_to_first_token_seconds": 13.79,
-        "mean_time_to_first_answer_token_seconds": 13.79
+        "mean_time_to_first_token_seconds": 13.94,
+        "mean_time_to_first_answer_token_seconds": 13.94
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15207,9 +15382,9 @@
         "artificial_analysis_economics_index": 63
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 3033.91,
+        "total_cost": 3011.26,
         "cost_per_task": {
-          "total_cost": 4.61
+          "total_cost": 4.57
         }
       },
       "pricing": {
@@ -15225,9 +15400,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 106,
-        "mean_time_to_first_token_seconds": 11.96,
-        "mean_time_to_first_answer_token_seconds": 11.96
+        "mean_output_tokens_per_second": 108,
+        "mean_time_to_first_token_seconds": 11.19,
+        "mean_time_to_first_answer_token_seconds": 11.19
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15255,9 +15430,9 @@
         "artificial_analysis_economics_index": 40
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 823.7,
+        "total_cost": 749.67,
         "cost_per_task": {
-          "total_cost": 1.29
+          "total_cost": 1.15
         }
       },
       "pricing": {
@@ -15273,9 +15448,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 216,
-        "mean_time_to_first_token_seconds": 6.14,
-        "mean_time_to_first_answer_token_seconds": 11.91
+        "mean_output_tokens_per_second": 211,
+        "mean_time_to_first_token_seconds": 5.62,
+        "mean_time_to_first_answer_token_seconds": 11.76
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15321,9 +15496,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 53,
-        "mean_time_to_first_token_seconds": 2.17,
-        "mean_time_to_first_answer_token_seconds": 2.17
+        "mean_output_tokens_per_second": 50,
+        "mean_time_to_first_token_seconds": 2.21,
+        "mean_time_to_first_answer_token_seconds": 2.21
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15369,9 +15544,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 55,
-        "mean_time_to_first_token_seconds": 3.69,
-        "mean_time_to_first_answer_token_seconds": 3.69
+        "mean_output_tokens_per_second": 56,
+        "mean_time_to_first_token_seconds": 3.63,
+        "mean_time_to_first_answer_token_seconds": 3.63
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15399,9 +15574,9 @@
         "artificial_analysis_economics_index": 59
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 5582.57,
+        "total_cost": 5544.53,
         "cost_per_task": {
-          "total_cost": 7.53
+          "total_cost": 7.45
         }
       },
       "pricing": {
@@ -15417,9 +15592,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 93,
-        "mean_time_to_first_token_seconds": 26.2,
-        "mean_time_to_first_answer_token_seconds": 26.2
+        "mean_output_tokens_per_second": 89,
+        "mean_time_to_first_token_seconds": 23.82,
+        "mean_time_to_first_answer_token_seconds": 23.82
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15465,9 +15640,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 157,
-        "mean_time_to_first_token_seconds": 6.76,
-        "mean_time_to_first_answer_token_seconds": 6.76
+        "mean_output_tokens_per_second": 155,
+        "mean_time_to_first_token_seconds": 6.8,
+        "mean_time_to_first_answer_token_seconds": 6.8
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15484,7 +15659,7 @@
         "slug": "stepfun"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 52,
@@ -15495,9 +15670,9 @@
         "artificial_analysis_economics_index": 50
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1237.81,
+        "total_cost": 1223.6,
         "cost_per_task": {
-          "total_cost": 1.93
+          "total_cost": 1.9
         }
       },
       "pricing": {
@@ -15513,9 +15688,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 164,
-        "mean_time_to_first_token_seconds": 0.77,
-        "mean_time_to_first_answer_token_seconds": 22.52
+        "mean_output_tokens_per_second": 166,
+        "mean_time_to_first_token_seconds": 0.75,
+        "mean_time_to_first_answer_token_seconds": 24.37
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15561,9 +15736,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 64,
-        "mean_time_to_first_token_seconds": 2.02,
-        "mean_time_to_first_answer_token_seconds": 92.24
+        "mean_output_tokens_per_second": 62,
+        "mean_time_to_first_token_seconds": 2.04,
+        "mean_time_to_first_answer_token_seconds": 87.29
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15609,9 +15784,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 133,
-        "mean_time_to_first_token_seconds": 16.19,
-        "mean_time_to_first_answer_token_seconds": 16.19
+        "mean_output_tokens_per_second": 134,
+        "mean_time_to_first_token_seconds": 14.87,
+        "mean_time_to_first_answer_token_seconds": 14.87
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15639,9 +15814,9 @@
         "artificial_analysis_economics_index": 65
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 6134.97,
+        "total_cost": 6440.87,
         "cost_per_task": {
-          "total_cost": 8.06
+          "total_cost": 8.71
         }
       },
       "pricing": {
@@ -15657,9 +15832,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 53,
-        "mean_time_to_first_token_seconds": 168.8,
-        "mean_time_to_first_answer_token_seconds": 168.8
+        "mean_output_tokens_per_second": 50,
+        "mean_time_to_first_token_seconds": 180.82,
+        "mean_time_to_first_answer_token_seconds": 180.82
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15705,9 +15880,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 232,
-        "mean_time_to_first_token_seconds": 0.63,
-        "mean_time_to_first_answer_token_seconds": 4.17
+        "mean_output_tokens_per_second": 237,
+        "mean_time_to_first_token_seconds": 0.62,
+        "mean_time_to_first_answer_token_seconds": 3.91
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15753,9 +15928,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 125,
-        "mean_time_to_first_token_seconds": 10,
-        "mean_time_to_first_answer_token_seconds": 10
+        "mean_output_tokens_per_second": 123,
+        "mean_time_to_first_token_seconds": 9.74,
+        "mean_time_to_first_answer_token_seconds": 9.74
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15801,9 +15976,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 230,
-        "mean_time_to_first_token_seconds": 18.55,
-        "mean_time_to_first_answer_token_seconds": 18.55
+        "mean_output_tokens_per_second": 231,
+        "mean_time_to_first_token_seconds": 18.81,
+        "mean_time_to_first_answer_token_seconds": 18.81
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15831,9 +16006,9 @@
         "artificial_analysis_economics_index": 44
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 2685.82,
+        "total_cost": 2755.42,
         "cost_per_task": {
-          "total_cost": 4.28
+          "total_cost": 4.38
         }
       },
       "pricing": {
@@ -15849,7 +16024,7 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 65,
+        "mean_output_tokens_per_second": 67,
         "mean_time_to_first_token_seconds": 10.68,
         "mean_time_to_first_answer_token_seconds": 10.68
       },
@@ -15879,7 +16054,7 @@
         "artificial_analysis_economics_index": 39
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 239.78,
+        "total_cost": 239.6,
         "cost_per_task": {
           "total_cost": 0.32
         }
@@ -15897,9 +16072,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 49,
-        "mean_time_to_first_token_seconds": 6.4,
-        "mean_time_to_first_answer_token_seconds": 39.28
+        "mean_output_tokens_per_second": 53,
+        "mean_time_to_first_token_seconds": 5.92,
+        "mean_time_to_first_answer_token_seconds": 46.32
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15927,9 +16102,9 @@
         "artificial_analysis_economics_index": 63
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 2491.69,
+        "total_cost": 2495.83,
         "cost_per_task": {
-          "total_cost": 3.37
+          "total_cost": 3.38
         }
       },
       "pricing": {
@@ -15945,9 +16120,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 52,
-        "mean_time_to_first_token_seconds": 47.11,
-        "mean_time_to_first_answer_token_seconds": 47.11
+        "mean_output_tokens_per_second": 49,
+        "mean_time_to_first_token_seconds": 49.59,
+        "mean_time_to_first_answer_token_seconds": 49.59
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -15993,9 +16168,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 142,
-        "mean_time_to_first_token_seconds": 10.63,
-        "mean_time_to_first_answer_token_seconds": 10.63
+        "mean_output_tokens_per_second": 146,
+        "mean_time_to_first_token_seconds": 11.13,
+        "mean_time_to_first_answer_token_seconds": 11.13
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16012,7 +16187,7 @@
         "slug": "xai"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 33,
+        "artificial_analysis_intelligence_index": 34,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 51,
@@ -16023,9 +16198,9 @@
         "artificial_analysis_economics_index": 49
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 7253.3,
+        "total_cost": 8240.25,
         "cost_per_task": {
-          "total_cost": 11.31
+          "total_cost": 13.13
         }
       },
       "pricing": {
@@ -16041,9 +16216,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 70,
-        "mean_time_to_first_token_seconds": 43.79,
-        "mean_time_to_first_answer_token_seconds": 43.79
+        "mean_output_tokens_per_second": 71,
+        "mean_time_to_first_token_seconds": 42.84,
+        "mean_time_to_first_answer_token_seconds": 42.84
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16089,9 +16264,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 68,
-        "mean_time_to_first_token_seconds": 40.85,
-        "mean_time_to_first_answer_token_seconds": 40.85
+        "mean_output_tokens_per_second": 66,
+        "mean_time_to_first_token_seconds": 43.27,
+        "mean_time_to_first_answer_token_seconds": 43.27
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16119,9 +16294,9 @@
         "artificial_analysis_economics_index": 37
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1983.54,
+        "total_cost": 1966.18,
         "cost_per_task": {
-          "total_cost": 3.47
+          "total_cost": 3.43
         }
       },
       "pricing": {
@@ -16137,9 +16312,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 88,
-        "mean_time_to_first_token_seconds": 2.77,
-        "mean_time_to_first_answer_token_seconds": 7.3
+        "mean_output_tokens_per_second": 85,
+        "mean_time_to_first_token_seconds": 2.68,
+        "mean_time_to_first_answer_token_seconds": 6.72
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16186,8 +16361,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 130,
-        "mean_time_to_first_token_seconds": 21.17,
-        "mean_time_to_first_answer_token_seconds": 21.17
+        "mean_time_to_first_token_seconds": 21.92,
+        "mean_time_to_first_answer_token_seconds": 21.92
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16215,9 +16390,9 @@
         "artificial_analysis_economics_index": 58
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1699.11,
+        "total_cost": 1685.02,
         "cost_per_task": {
-          "total_cost": 2.28
+          "total_cost": 2.25
         }
       },
       "pricing": {
@@ -16233,9 +16408,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 237,
-        "mean_time_to_first_token_seconds": 15.8,
-        "mean_time_to_first_answer_token_seconds": 15.8
+        "mean_output_tokens_per_second": 230,
+        "mean_time_to_first_token_seconds": 16.13,
+        "mean_time_to_first_answer_token_seconds": 16.13
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16281,9 +16456,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 177,
-        "mean_time_to_first_token_seconds": 0.93,
-        "mean_time_to_first_answer_token_seconds": 11.56
+        "mean_output_tokens_per_second": 176,
+        "mean_time_to_first_token_seconds": 0.94,
+        "mean_time_to_first_answer_token_seconds": 13.27
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16329,9 +16504,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 120,
-        "mean_time_to_first_token_seconds": 321.14,
-        "mean_time_to_first_answer_token_seconds": 321.14
+        "mean_output_tokens_per_second": 122,
+        "mean_time_to_first_token_seconds": 277.28,
+        "mean_time_to_first_answer_token_seconds": 277.28
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16355,13 +16530,13 @@
         "artificial_analysis_strategy_and_ops_index": 68,
         "artificial_analysis_legal_index": 64,
         "artificial_analysis_healthcare_and_medical_index": 63,
-        "artificial_analysis_engineering_index": 63,
+        "artificial_analysis_engineering_index": 64,
         "artificial_analysis_economics_index": 64
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 4953.58,
+        "total_cost": 4989.03,
         "cost_per_task": {
-          "total_cost": 7.89
+          "total_cost": 7.96
         }
       },
       "pricing": {
@@ -16378,8 +16553,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 170,
-        "mean_time_to_first_token_seconds": 131.78,
-        "mean_time_to_first_answer_token_seconds": 131.78
+        "mean_time_to_first_token_seconds": 133.35,
+        "mean_time_to_first_answer_token_seconds": 133.35
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16425,9 +16600,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 129,
-        "mean_time_to_first_token_seconds": 4.66,
-        "mean_time_to_first_answer_token_seconds": 4.66
+        "mean_output_tokens_per_second": 128,
+        "mean_time_to_first_token_seconds": 4.76,
+        "mean_time_to_first_answer_token_seconds": 4.76
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16444,7 +16619,7 @@
         "slug": "meta"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 51,
@@ -16455,9 +16630,9 @@
         "artificial_analysis_economics_index": 50
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 3537.01,
+        "total_cost": 3737.02,
         "cost_per_task": {
-          "total_cost": 5.21
+          "total_cost": 5.64
         }
       },
       "pricing": {
@@ -16473,9 +16648,57 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 110,
-        "mean_time_to_first_token_seconds": 11.22,
-        "mean_time_to_first_answer_token_seconds": 11.22
+        "mean_output_tokens_per_second": 144,
+        "mean_time_to_first_token_seconds": 9.06,
+        "mean_time_to_first_answer_token_seconds": 9.06
+      },
+      "median_output_tokens_per_second": null,
+      "median_time_to_first_token_seconds": null,
+      "median_end_to_end_response_time_seconds": null
+    },
+    "openai/gpt-6-3-astra-persistent": {
+      "id": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "slug": "gpt-6-3-astra-persistent",
+      "release_date": "2026-12-11",
+      "model_creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI",
+        "slug": "openai"
+      },
+      "evaluations": {
+        "artificial_analysis_intelligence_index": 61,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "artificial_analysis_finance_and_accounting_index": 63,
+        "artificial_analysis_strategy_and_ops_index": 66,
+        "artificial_analysis_legal_index": 61,
+        "artificial_analysis_healthcare_and_medical_index": null,
+        "artificial_analysis_engineering_index": 63,
+        "artificial_analysis_economics_index": 65
+      },
+      "artificial_analysis_intelligence_index_cost": {
+        "total_cost": 20576.82,
+        "cost_per_task": {
+          "total_cost": 30.53
+        }
+      },
+      "pricing": {
+        "price_1m_input_tokens": 8,
+        "price_1m_output_tokens": 40,
+        "price_1m_cache_hit_tokens": 0.4,
+        "price_1m_cache_write_tokens": 10
+      },
+      "performance": {
+        "median_output_tokens_per_second": null,
+        "median_time_to_first_token_seconds": null,
+        "median_time_to_first_answer_token_seconds": null,
+        "median_end_to_end_response_time_seconds": null
+      },
+      "performance_v3": {
+        "mean_output_tokens_per_second": 50,
+        "mean_time_to_first_token_seconds": 225.94,
+        "mean_time_to_first_answer_token_seconds": 225.94
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16521,9 +16744,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 243,
-        "mean_time_to_first_token_seconds": 45.17,
-        "mean_time_to_first_answer_token_seconds": 45.17
+        "mean_output_tokens_per_second": 245,
+        "mean_time_to_first_token_seconds": 47.85,
+        "mean_time_to_first_answer_token_seconds": 47.85
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16569,9 +16792,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 228,
-        "mean_time_to_first_token_seconds": 4.92,
-        "mean_time_to_first_answer_token_seconds": 4.92
+        "mean_output_tokens_per_second": 227,
+        "mean_time_to_first_token_seconds": 5.1,
+        "mean_time_to_first_answer_token_seconds": 5.1
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16617,9 +16840,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 112,
-        "mean_time_to_first_token_seconds": 4.99,
-        "mean_time_to_first_answer_token_seconds": 4.99
+        "mean_output_tokens_per_second": 113,
+        "mean_time_to_first_token_seconds": 5.42,
+        "mean_time_to_first_answer_token_seconds": 5.42
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16647,9 +16870,9 @@
         "artificial_analysis_economics_index": 49
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 630.92,
+        "total_cost": 618.43,
         "cost_per_task": {
-          "total_cost": 0.99
+          "total_cost": 0.97
         }
       },
       "pricing": {
@@ -16665,9 +16888,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 143,
-        "mean_time_to_first_token_seconds": 1.6,
-        "mean_time_to_first_answer_token_seconds": 53.7
+        "mean_output_tokens_per_second": 146,
+        "mean_time_to_first_token_seconds": 1.62,
+        "mean_time_to_first_answer_token_seconds": 51.06
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16695,9 +16918,9 @@
         "artificial_analysis_economics_index": 63
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1862.13,
+        "total_cost": 1868.17,
         "cost_per_task": {
-          "total_cost": 2.83
+          "total_cost": 2.84
         }
       },
       "pricing": {
@@ -16713,9 +16936,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 164,
-        "mean_time_to_first_token_seconds": 39.4,
-        "mean_time_to_first_answer_token_seconds": 39.4
+        "mean_output_tokens_per_second": 163,
+        "mean_time_to_first_token_seconds": 40.78,
+        "mean_time_to_first_answer_token_seconds": 40.78
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16761,9 +16984,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 212,
-        "mean_time_to_first_token_seconds": 3.39,
-        "mean_time_to_first_answer_token_seconds": 3.39
+        "mean_output_tokens_per_second": 208,
+        "mean_time_to_first_token_seconds": 3.4,
+        "mean_time_to_first_answer_token_seconds": 3.4
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16809,9 +17032,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 162,
-        "mean_time_to_first_token_seconds": 16.84,
-        "mean_time_to_first_answer_token_seconds": 16.84
+        "mean_output_tokens_per_second": 160,
+        "mean_time_to_first_token_seconds": 17.89,
+        "mean_time_to_first_answer_token_seconds": 17.89
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16828,7 +17051,7 @@
         "slug": "mistral"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 33,
+        "artificial_analysis_intelligence_index": 34,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 49,
@@ -16839,9 +17062,9 @@
         "artificial_analysis_economics_index": 46
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 354.84,
+        "total_cost": 349.38,
         "cost_per_task": {
-          "total_cost": 0.58
+          "total_cost": 0.57
         }
       },
       "pricing": {
@@ -16857,9 +17080,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 292,
+        "mean_output_tokens_per_second": 287,
         "mean_time_to_first_token_seconds": 1.01,
-        "mean_time_to_first_answer_token_seconds": 25.2
+        "mean_time_to_first_answer_token_seconds": 26.57
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16887,7 +17110,7 @@
         "artificial_analysis_economics_index": 67
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 2410.05,
+        "total_cost": 2409.79,
         "cost_per_task": {
           "total_cost": 3.48
         }
@@ -16905,9 +17128,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 129,
-        "mean_time_to_first_token_seconds": 24.92,
-        "mean_time_to_first_answer_token_seconds": 24.92
+        "mean_output_tokens_per_second": 126,
+        "mean_time_to_first_token_seconds": 25.07,
+        "mean_time_to_first_answer_token_seconds": 25.07
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16935,7 +17158,7 @@
         "artificial_analysis_economics_index": 14
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 140.24,
+        "total_cost": 142.88,
         "cost_per_task": {
           "total_cost": 0.17
         }
@@ -16953,9 +17176,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 92,
-        "mean_time_to_first_token_seconds": 1.7,
-        "mean_time_to_first_answer_token_seconds": 24.34
+        "mean_output_tokens_per_second": 87,
+        "mean_time_to_first_token_seconds": 1.71,
+        "mean_time_to_first_answer_token_seconds": 33.5
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -16979,13 +17202,13 @@
         "artificial_analysis_strategy_and_ops_index": 71,
         "artificial_analysis_legal_index": 65,
         "artificial_analysis_healthcare_and_medical_index": 66,
-        "artificial_analysis_engineering_index": 68,
+        "artificial_analysis_engineering_index": 69,
         "artificial_analysis_economics_index": 69
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 23285.61,
+        "total_cost": 23310.91,
         "cost_per_task": {
-          "total_cost": 32.63
+          "total_cost": 32.67
         }
       },
       "pricing": {
@@ -17001,9 +17224,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 109,
-        "mean_time_to_first_token_seconds": 242.93,
-        "mean_time_to_first_answer_token_seconds": 242.93
+        "mean_output_tokens_per_second": 108,
+        "mean_time_to_first_token_seconds": 249.08,
+        "mean_time_to_first_answer_token_seconds": 249.08
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17031,9 +17254,9 @@
         "artificial_analysis_economics_index": 49
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 9627.85,
+        "total_cost": 10271.7,
         "cost_per_task": {
-          "total_cost": 14.89
+          "total_cost": 16.07
         }
       },
       "pricing": {
@@ -17049,9 +17272,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 66,
-        "mean_time_to_first_token_seconds": 67.38,
-        "mean_time_to_first_answer_token_seconds": 67.38
+        "mean_output_tokens_per_second": 65,
+        "mean_time_to_first_token_seconds": 73.34,
+        "mean_time_to_first_answer_token_seconds": 73.34
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17079,7 +17302,7 @@
         "artificial_analysis_economics_index": 20
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 91.58,
+        "total_cost": 90.38,
         "cost_per_task": {
           "total_cost": 0.16
         }
@@ -17127,9 +17350,9 @@
         "artificial_analysis_economics_index": 53
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 3188.72,
+        "total_cost": 3161.84,
         "cost_per_task": {
-          "total_cost": 4.59
+          "total_cost": 4.55
         }
       },
       "pricing": {
@@ -17146,8 +17369,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 33,
-        "mean_time_to_first_token_seconds": 3.76,
-        "mean_time_to_first_answer_token_seconds": 159.4
+        "mean_time_to_first_token_seconds": 3.73,
+        "mean_time_to_first_answer_token_seconds": 170.9
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17193,8 +17416,8 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 400,
-        "mean_time_to_first_token_seconds": 0.72,
+        "mean_output_tokens_per_second": 390,
+        "mean_time_to_first_token_seconds": 0.74,
         "mean_time_to_first_answer_token_seconds": 4.73
       },
       "median_output_tokens_per_second": null,
@@ -17223,7 +17446,7 @@
         "artificial_analysis_economics_index": 37
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 180.51,
+        "total_cost": 182.58,
         "cost_per_task": {
           "total_cost": 0.27
         }
@@ -17241,9 +17464,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 141,
-        "mean_time_to_first_token_seconds": 60.53,
-        "mean_time_to_first_answer_token_seconds": 60.53
+        "mean_output_tokens_per_second": 143,
+        "mean_time_to_first_token_seconds": 52.96,
+        "mean_time_to_first_answer_token_seconds": 52.96
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17260,7 +17483,7 @@
         "slug": "subquadratic"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 37,
+        "artificial_analysis_intelligence_index": 38,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 46,
@@ -17271,9 +17494,9 @@
         "artificial_analysis_economics_index": 44
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 538.95,
+        "total_cost": 552.16,
         "cost_per_task": {
-          "total_cost": 0.89
+          "total_cost": 0.92
         }
       },
       "pricing": {
@@ -17289,9 +17512,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 167,
-        "mean_time_to_first_token_seconds": 72.84,
-        "mean_time_to_first_answer_token_seconds": 72.84
+        "mean_output_tokens_per_second": 155,
+        "mean_time_to_first_token_seconds": 77.15,
+        "mean_time_to_first_answer_token_seconds": 77.15
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17319,7 +17542,7 @@
         "artificial_analysis_economics_index": 61
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1688.99,
+        "total_cost": 1689.8,
         "cost_per_task": {
           "total_cost": 2.39
         }
@@ -17337,9 +17560,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 55,
-        "mean_time_to_first_token_seconds": 13.65,
-        "mean_time_to_first_answer_token_seconds": 13.65
+        "mean_output_tokens_per_second": 53,
+        "mean_time_to_first_token_seconds": 15.52,
+        "mean_time_to_first_answer_token_seconds": 15.52
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17356,7 +17579,7 @@
         "slug": "inclusionai"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 29,
+        "artificial_analysis_intelligence_index": 30,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 44,
@@ -17367,9 +17590,9 @@
         "artificial_analysis_economics_index": 41
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 2485.22,
+        "total_cost": 2415.41,
         "cost_per_task": {
-          "total_cost": 4.2
+          "total_cost": 4.06
         }
       },
       "pricing": {
@@ -17385,9 +17608,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 118,
-        "mean_time_to_first_token_seconds": 3.38,
-        "mean_time_to_first_answer_token_seconds": 30.24
+        "mean_output_tokens_per_second": 113,
+        "mean_time_to_first_token_seconds": 3.41,
+        "mean_time_to_first_answer_token_seconds": 32.2
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17415,9 +17638,9 @@
         "artificial_analysis_economics_index": 67
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 12391.18,
+        "total_cost": 12373.94,
         "cost_per_task": {
-          "total_cost": 18.26
+          "total_cost": 18.22
         }
       },
       "pricing": {
@@ -17434,8 +17657,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 110,
-        "mean_time_to_first_token_seconds": 59.98,
-        "mean_time_to_first_answer_token_seconds": 59.98
+        "mean_time_to_first_token_seconds": 64.02,
+        "mean_time_to_first_answer_token_seconds": 64.02
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17463,9 +17686,9 @@
         "artificial_analysis_economics_index": 46
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 73.64,
+        "total_cost": 76.02,
         "cost_per_task": {
-          "total_cost": 0.0882
+          "total_cost": 0.0932
         }
       },
       "pricing": {
@@ -17481,9 +17704,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 285,
-        "mean_time_to_first_token_seconds": 12.94,
-        "mean_time_to_first_answer_token_seconds": 12.94
+        "mean_output_tokens_per_second": 287,
+        "mean_time_to_first_token_seconds": 14.75,
+        "mean_time_to_first_answer_token_seconds": 14.75
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17529,9 +17752,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 11,
-        "mean_time_to_first_token_seconds": 3.21,
-        "mean_time_to_first_answer_token_seconds": 222.14
+        "mean_output_tokens_per_second": 84,
+        "mean_time_to_first_token_seconds": 2.62,
+        "mean_time_to_first_answer_token_seconds": 117.03
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17555,13 +17778,13 @@
         "artificial_analysis_strategy_and_ops_index": 68,
         "artificial_analysis_legal_index": 66,
         "artificial_analysis_healthcare_and_medical_index": 62,
-        "artificial_analysis_engineering_index": 63,
+        "artificial_analysis_engineering_index": 64,
         "artificial_analysis_economics_index": 64
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 7688.96,
+        "total_cost": 7699.74,
         "cost_per_task": {
-          "total_cost": 7.52
+          "total_cost": 7.54
         }
       },
       "pricing": {
@@ -17578,8 +17801,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 132,
-        "mean_time_to_first_token_seconds": 58.02,
-        "mean_time_to_first_answer_token_seconds": 58.02
+        "mean_time_to_first_token_seconds": 55.12,
+        "mean_time_to_first_answer_token_seconds": 55.12
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17607,7 +17830,7 @@
         "artificial_analysis_economics_index": 45
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1440.89,
+        "total_cost": 1437.24,
         "cost_per_task": {
           "total_cost": 2.28
         }
@@ -17625,9 +17848,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 257,
-        "mean_time_to_first_token_seconds": 173.59,
-        "mean_time_to_first_answer_token_seconds": 173.59
+        "mean_output_tokens_per_second": 256,
+        "mean_time_to_first_token_seconds": 175.61,
+        "mean_time_to_first_answer_token_seconds": 175.61
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17673,9 +17896,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 132,
-        "mean_time_to_first_token_seconds": 9.29,
-        "mean_time_to_first_answer_token_seconds": 9.29
+        "mean_output_tokens_per_second": 133,
+        "mean_time_to_first_token_seconds": 9.17,
+        "mean_time_to_first_answer_token_seconds": 9.17
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17692,20 +17915,20 @@
         "slug": "deepseek"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 38,
+        "artificial_analysis_intelligence_index": 40,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 47,
         "artificial_analysis_strategy_and_ops_index": 55,
         "artificial_analysis_legal_index": 41,
         "artificial_analysis_healthcare_and_medical_index": 43,
-        "artificial_analysis_engineering_index": 41,
+        "artificial_analysis_engineering_index": 42,
         "artificial_analysis_economics_index": 45
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 608.88,
+        "total_cost": 701,
         "cost_per_task": {
-          "total_cost": 0.97
+          "total_cost": 1.17
         }
       },
       "pricing": {
@@ -17721,9 +17944,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 216,
-        "mean_time_to_first_token_seconds": 0.98,
-        "mean_time_to_first_answer_token_seconds": 33.9
+        "mean_output_tokens_per_second": 211,
+        "mean_time_to_first_token_seconds": 0.96,
+        "mean_time_to_first_answer_token_seconds": 32.25
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17769,9 +17992,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 67,
-        "mean_time_to_first_token_seconds": 2.96,
-        "mean_time_to_first_answer_token_seconds": 2.96
+        "mean_output_tokens_per_second": 66,
+        "mean_time_to_first_token_seconds": 3.34,
+        "mean_time_to_first_answer_token_seconds": 3.34
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17817,9 +18040,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 191,
-        "mean_time_to_first_token_seconds": 6.28,
-        "mean_time_to_first_answer_token_seconds": 6.28
+        "mean_output_tokens_per_second": 189,
+        "mean_time_to_first_token_seconds": 6.49,
+        "mean_time_to_first_answer_token_seconds": 6.49
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17865,9 +18088,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 54,
-        "mean_time_to_first_token_seconds": 3.06,
-        "mean_time_to_first_answer_token_seconds": 3.06
+        "mean_output_tokens_per_second": 52,
+        "mean_time_to_first_token_seconds": 3.11,
+        "mean_time_to_first_answer_token_seconds": 3.11
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17913,9 +18136,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 129,
-        "mean_time_to_first_token_seconds": 14.28,
-        "mean_time_to_first_answer_token_seconds": 14.28
+        "mean_output_tokens_per_second": 126,
+        "mean_time_to_first_token_seconds": 14.67,
+        "mean_time_to_first_answer_token_seconds": 14.67
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -17943,9 +18166,9 @@
         "artificial_analysis_economics_index": 62
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 7869.05,
+        "total_cost": 7843.66,
         "cost_per_task": {
-          "total_cost": 8.8
+          "total_cost": 8.75
         }
       },
       "pricing": {
@@ -17961,9 +18184,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 93,
-        "mean_time_to_first_token_seconds": 65.7,
-        "mean_time_to_first_answer_token_seconds": 65.7
+        "mean_output_tokens_per_second": 86,
+        "mean_time_to_first_token_seconds": 68.08,
+        "mean_time_to_first_answer_token_seconds": 68.08
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18010,8 +18233,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 226,
-        "mean_time_to_first_token_seconds": 7.66,
-        "mean_time_to_first_answer_token_seconds": 7.66
+        "mean_time_to_first_token_seconds": 7.93,
+        "mean_time_to_first_answer_token_seconds": 7.93
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18039,9 +18262,9 @@
         "artificial_analysis_economics_index": 51
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 3141.51,
+        "total_cost": 3131.02,
         "cost_per_task": {
-          "total_cost": 4.96
+          "total_cost": 4.94
         }
       },
       "pricing": {
@@ -18058,8 +18281,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 141,
-        "mean_time_to_first_token_seconds": 24.38,
-        "mean_time_to_first_answer_token_seconds": 24.38
+        "mean_time_to_first_token_seconds": 26.67,
+        "mean_time_to_first_answer_token_seconds": 26.67
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18087,9 +18310,9 @@
         "artificial_analysis_economics_index": 62
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 3604.17,
+        "total_cost": 3592.51,
         "cost_per_task": {
-          "total_cost": 4.39
+          "total_cost": 4.36
         }
       },
       "pricing": {
@@ -18106,8 +18329,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 130,
-        "mean_time_to_first_token_seconds": 27.15,
-        "mean_time_to_first_answer_token_seconds": 27.15
+        "mean_time_to_first_token_seconds": 27.82,
+        "mean_time_to_first_answer_token_seconds": 27.82
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18124,7 +18347,7 @@
         "slug": "kimi"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 43,
+        "artificial_analysis_intelligence_index": 44,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 53,
@@ -18135,9 +18358,9 @@
         "artificial_analysis_economics_index": 53
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 949.43,
+        "total_cost": 996.39,
         "cost_per_task": {
-          "total_cost": 1.54
+          "total_cost": 1.64
         }
       },
       "pricing": {
@@ -18197,9 +18420,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 66,
-        "mean_time_to_first_token_seconds": 95.25,
-        "mean_time_to_first_answer_token_seconds": 95.25
+        "mean_output_tokens_per_second": 64,
+        "mean_time_to_first_token_seconds": 98.39,
+        "mean_time_to_first_answer_token_seconds": 98.39
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18223,13 +18446,13 @@
         "artificial_analysis_strategy_and_ops_index": 74,
         "artificial_analysis_legal_index": 69,
         "artificial_analysis_healthcare_and_medical_index": 70,
-        "artificial_analysis_engineering_index": 69,
+        "artificial_analysis_engineering_index": 70,
         "artificial_analysis_economics_index": 69
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 7844.13,
+        "total_cost": 7834.6,
         "cost_per_task": {
-          "total_cost": 11.56
+          "total_cost": 11.54
         }
       },
       "pricing": {
@@ -18245,9 +18468,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 128,
-        "mean_time_to_first_token_seconds": 130.5,
-        "mean_time_to_first_answer_token_seconds": 130.5
+        "mean_output_tokens_per_second": 126,
+        "mean_time_to_first_token_seconds": 138.52,
+        "mean_time_to_first_answer_token_seconds": 138.52
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18293,9 +18516,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 121,
-        "mean_time_to_first_token_seconds": 9.11,
-        "mean_time_to_first_answer_token_seconds": 9.11
+        "mean_output_tokens_per_second": 119,
+        "mean_time_to_first_token_seconds": 8.9,
+        "mean_time_to_first_answer_token_seconds": 8.9
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18341,9 +18564,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 125,
-        "mean_time_to_first_token_seconds": 3.65,
-        "mean_time_to_first_answer_token_seconds": 34.58
+        "mean_output_tokens_per_second": 124,
+        "mean_time_to_first_token_seconds": 3.71,
+        "mean_time_to_first_answer_token_seconds": 39.42
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18389,7 +18612,7 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 65,
+        "mean_output_tokens_per_second": 63,
         "mean_time_to_first_token_seconds": 1.73,
         "mean_time_to_first_answer_token_seconds": 1.73
       },
@@ -18437,9 +18660,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 207,
-        "mean_time_to_first_token_seconds": 2.87,
-        "mean_time_to_first_answer_token_seconds": 2.87
+        "mean_output_tokens_per_second": 203,
+        "mean_time_to_first_token_seconds": 2.9,
+        "mean_time_to_first_answer_token_seconds": 2.9
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18485,9 +18708,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 227,
-        "mean_time_to_first_token_seconds": 9.98,
-        "mean_time_to_first_answer_token_seconds": 9.98
+        "mean_output_tokens_per_second": 228,
+        "mean_time_to_first_token_seconds": 9.78,
+        "mean_time_to_first_answer_token_seconds": 9.78
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18511,11 +18734,11 @@
         "artificial_analysis_strategy_and_ops_index": 50,
         "artificial_analysis_legal_index": 48,
         "artificial_analysis_healthcare_and_medical_index": 45,
-        "artificial_analysis_engineering_index": 49,
+        "artificial_analysis_engineering_index": 50,
         "artificial_analysis_economics_index": 51
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 932.54,
+        "total_cost": 930.06,
         "cost_per_task": {
           "total_cost": 1.08
         }
@@ -18534,8 +18757,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 63,
-        "mean_time_to_first_token_seconds": 163.35,
-        "mean_time_to_first_answer_token_seconds": 163.35
+        "mean_time_to_first_token_seconds": 169.51,
+        "mean_time_to_first_answer_token_seconds": 169.51
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18563,9 +18786,9 @@
         "artificial_analysis_economics_index": 57
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 8676.14,
+        "total_cost": 8674.77,
         "cost_per_task": {
-          "total_cost": 12.25
+          "total_cost": 12.24
         }
       },
       "pricing": {
@@ -18581,9 +18804,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 153,
-        "mean_time_to_first_token_seconds": 214.22,
-        "mean_time_to_first_answer_token_seconds": 214.22
+        "mean_output_tokens_per_second": 154,
+        "mean_time_to_first_token_seconds": 222.47,
+        "mean_time_to_first_answer_token_seconds": 222.47
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18611,9 +18834,9 @@
         "artificial_analysis_economics_index": 57
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 5763.62,
+        "total_cost": 5782.73,
         "cost_per_task": {
-          "total_cost": 8.01
+          "total_cost": 8.05
         }
       },
       "pricing": {
@@ -18629,9 +18852,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 79,
-        "mean_time_to_first_token_seconds": 6.89,
-        "mean_time_to_first_answer_token_seconds": 6.89
+        "mean_output_tokens_per_second": 78,
+        "mean_time_to_first_token_seconds": 8.11,
+        "mean_time_to_first_answer_token_seconds": 8.11
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18677,9 +18900,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 157,
-        "mean_time_to_first_token_seconds": 8.97,
-        "mean_time_to_first_answer_token_seconds": 8.97
+        "mean_output_tokens_per_second": 154,
+        "mean_time_to_first_token_seconds": 9.12,
+        "mean_time_to_first_answer_token_seconds": 9.12
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18725,9 +18948,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 135,
-        "mean_time_to_first_token_seconds": 3.67,
-        "mean_time_to_first_answer_token_seconds": 3.67
+        "mean_output_tokens_per_second": 138,
+        "mean_time_to_first_token_seconds": 3.56,
+        "mean_time_to_first_answer_token_seconds": 3.56
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18773,9 +18996,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 116,
-        "mean_time_to_first_token_seconds": 1.87,
-        "mean_time_to_first_answer_token_seconds": 1.87
+        "mean_output_tokens_per_second": 114,
+        "mean_time_to_first_token_seconds": 1.89,
+        "mean_time_to_first_answer_token_seconds": 1.89
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18822,8 +19045,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 61,
-        "mean_time_to_first_token_seconds": 5.4,
-        "mean_time_to_first_answer_token_seconds": 5.4
+        "mean_time_to_first_token_seconds": 5.77,
+        "mean_time_to_first_answer_token_seconds": 5.77
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18851,9 +19074,9 @@
         "artificial_analysis_economics_index": 36
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 723.14,
+        "total_cost": 691.41,
         "cost_per_task": {
-          "total_cost": 1.16
+          "total_cost": 1.09
         }
       },
       "pricing": {
@@ -18869,9 +19092,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 247,
-        "mean_time_to_first_token_seconds": 1.85,
-        "mean_time_to_first_answer_token_seconds": 22.36
+        "mean_output_tokens_per_second": 243,
+        "mean_time_to_first_token_seconds": 1.91,
+        "mean_time_to_first_answer_token_seconds": 23.12
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18917,9 +19140,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 58,
-        "mean_time_to_first_token_seconds": 3.76,
-        "mean_time_to_first_answer_token_seconds": 3.76
+        "mean_output_tokens_per_second": 59,
+        "mean_time_to_first_token_seconds": 3.64,
+        "mean_time_to_first_answer_token_seconds": 3.64
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -18965,9 +19188,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 68,
-        "mean_time_to_first_token_seconds": 12.03,
-        "mean_time_to_first_answer_token_seconds": 12.03
+        "mean_output_tokens_per_second": 66,
+        "mean_time_to_first_token_seconds": 14.67,
+        "mean_time_to_first_answer_token_seconds": 14.67
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19014,8 +19237,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 109,
-        "mean_time_to_first_token_seconds": 10.56,
-        "mean_time_to_first_answer_token_seconds": 10.56
+        "mean_time_to_first_token_seconds": 10.04,
+        "mean_time_to_first_answer_token_seconds": 10.04
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19043,9 +19266,9 @@
         "artificial_analysis_economics_index": 43
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1472.55,
+        "total_cost": 1488.4,
         "cost_per_task": {
-          "total_cost": 2.12
+          "total_cost": 2.15
         }
       },
       "pricing": {
@@ -19061,9 +19284,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 349,
-        "mean_time_to_first_token_seconds": 18.31,
-        "mean_time_to_first_answer_token_seconds": 18.31
+        "mean_output_tokens_per_second": 342,
+        "mean_time_to_first_token_seconds": 17.52,
+        "mean_time_to_first_answer_token_seconds": 17.52
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19110,8 +19333,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 97,
-        "mean_time_to_first_token_seconds": 2.67,
-        "mean_time_to_first_answer_token_seconds": 62.81
+        "mean_time_to_first_token_seconds": 2.65,
+        "mean_time_to_first_answer_token_seconds": 60.67
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19139,9 +19362,9 @@
         "artificial_analysis_economics_index": 29
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 575.69,
+        "total_cost": 570.62,
         "cost_per_task": {
-          "total_cost": 0.94
+          "total_cost": 0.93
         }
       },
       "pricing": {
@@ -19157,9 +19380,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 81,
-        "mean_time_to_first_token_seconds": 2.58,
-        "mean_time_to_first_answer_token_seconds": 2.58
+        "mean_output_tokens_per_second": 80,
+        "mean_time_to_first_token_seconds": 2.59,
+        "mean_time_to_first_answer_token_seconds": 2.59
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19187,9 +19410,9 @@
         "artificial_analysis_economics_index": 35
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 454.34,
+        "total_cost": 459.66,
         "cost_per_task": {
-          "total_cost": 0.71
+          "total_cost": 0.72
         }
       },
       "pricing": {
@@ -19205,9 +19428,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 90,
-        "mean_time_to_first_token_seconds": 5.11,
-        "mean_time_to_first_answer_token_seconds": 56.14
+        "mean_output_tokens_per_second": 88,
+        "mean_time_to_first_token_seconds": 4.92,
+        "mean_time_to_first_answer_token_seconds": 52.47
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19224,20 +19447,20 @@
         "slug": "google"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 50,
+        "artificial_analysis_intelligence_index": 51,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 59,
         "artificial_analysis_strategy_and_ops_index": 62,
         "artificial_analysis_legal_index": 58,
         "artificial_analysis_healthcare_and_medical_index": 54,
-        "artificial_analysis_engineering_index": 55,
+        "artificial_analysis_engineering_index": 56,
         "artificial_analysis_economics_index": 57
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 3988.17,
+        "total_cost": 4052.03,
         "cost_per_task": {
-          "total_cost": 3.61
+          "total_cost": 3.74
         }
       },
       "pricing": {
@@ -19253,9 +19476,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 221,
-        "mean_time_to_first_token_seconds": 37.71,
-        "mean_time_to_first_answer_token_seconds": 37.71
+        "mean_output_tokens_per_second": 212,
+        "mean_time_to_first_token_seconds": 39.03,
+        "mean_time_to_first_answer_token_seconds": 39.03
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19283,9 +19506,9 @@
         "artificial_analysis_economics_index": 55
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 1749.38,
+        "total_cost": 1760.68,
         "cost_per_task": {
-          "total_cost": 2.17
+          "total_cost": 2.19
         }
       },
       "pricing": {
@@ -19301,9 +19524,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 199,
-        "mean_time_to_first_token_seconds": 11.72,
-        "mean_time_to_first_answer_token_seconds": 11.72
+        "mean_output_tokens_per_second": 200,
+        "mean_time_to_first_token_seconds": 11.87,
+        "mean_time_to_first_answer_token_seconds": 11.87
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19331,9 +19554,9 @@
         "artificial_analysis_economics_index": 38
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 437.61,
+        "total_cost": 428.28,
         "cost_per_task": {
-          "total_cost": 0.71
+          "total_cost": 0.69
         }
       },
       "pricing": {
@@ -19349,9 +19572,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 101,
-        "mean_time_to_first_token_seconds": 2.68,
-        "mean_time_to_first_answer_token_seconds": 44.33
+        "mean_output_tokens_per_second": 99,
+        "mean_time_to_first_token_seconds": 2.7,
+        "mean_time_to_first_answer_token_seconds": 46.12
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19397,9 +19620,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 114,
-        "mean_time_to_first_token_seconds": 62.48,
-        "mean_time_to_first_answer_token_seconds": 62.48
+        "mean_output_tokens_per_second": 115,
+        "mean_time_to_first_token_seconds": 65.81,
+        "mean_time_to_first_answer_token_seconds": 65.81
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19427,9 +19650,9 @@
         "artificial_analysis_economics_index": 27
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 575.4,
+        "total_cost": 581.18,
         "cost_per_task": {
-          "total_cost": 0.87
+          "total_cost": 0.88
         }
       },
       "pricing": {
@@ -19445,9 +19668,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 387,
-        "mean_time_to_first_token_seconds": 0.65,
-        "mean_time_to_first_answer_token_seconds": 7.72
+        "mean_output_tokens_per_second": 370,
+        "mean_time_to_first_token_seconds": 0.7,
+        "mean_time_to_first_answer_token_seconds": 9.37
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19475,9 +19698,9 @@
         "artificial_analysis_economics_index": 45
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 871.36,
+        "total_cost": 878.29,
         "cost_per_task": {
-          "total_cost": 1.37
+          "total_cost": 1.39
         }
       },
       "pricing": {
@@ -19493,9 +19716,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 143,
-        "mean_time_to_first_token_seconds": 0.75,
-        "mean_time_to_first_answer_token_seconds": 29.9
+        "mean_output_tokens_per_second": 137,
+        "mean_time_to_first_token_seconds": 0.77,
+        "mean_time_to_first_answer_token_seconds": 34.12
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19512,20 +19735,20 @@
         "slug": "deepseek"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 36,
+        "artificial_analysis_intelligence_index": 37,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 46,
         "artificial_analysis_strategy_and_ops_index": 54,
         "artificial_analysis_legal_index": 40,
         "artificial_analysis_healthcare_and_medical_index": null,
-        "artificial_analysis_engineering_index": 39,
+        "artificial_analysis_engineering_index": 40,
         "artificial_analysis_economics_index": 43
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 580.85,
+        "total_cost": 664.79,
         "cost_per_task": {
-          "total_cost": 0.96
+          "total_cost": 1.14
         }
       },
       "pricing": {
@@ -19541,9 +19764,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 191,
-        "mean_time_to_first_token_seconds": 0.87,
-        "mean_time_to_first_answer_token_seconds": 23.61
+        "mean_output_tokens_per_second": 186,
+        "mean_time_to_first_token_seconds": 0.8,
+        "mean_time_to_first_answer_token_seconds": 26.43
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19590,8 +19813,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 60,
-        "mean_time_to_first_token_seconds": 40.14,
-        "mean_time_to_first_answer_token_seconds": 40.14
+        "mean_time_to_first_token_seconds": 40.97,
+        "mean_time_to_first_answer_token_seconds": 40.97
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19654,11 +19877,11 @@
         "artificial_analysis_strategy_and_ops_index": 66,
         "artificial_analysis_legal_index": 63,
         "artificial_analysis_healthcare_and_medical_index": 59,
-        "artificial_analysis_engineering_index": 59,
+        "artificial_analysis_engineering_index": 60,
         "artificial_analysis_economics_index": 62
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 4271.67,
+        "total_cost": 4270.77,
         "cost_per_task": {
           "total_cost": 3.8
         }
@@ -19676,9 +19899,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 234,
-        "mean_time_to_first_token_seconds": 26.4,
-        "mean_time_to_first_answer_token_seconds": 26.4
+        "mean_output_tokens_per_second": 237,
+        "mean_time_to_first_token_seconds": 27.7,
+        "mean_time_to_first_answer_token_seconds": 27.7
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19725,8 +19948,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 60,
-        "mean_time_to_first_token_seconds": 12.65,
-        "mean_time_to_first_answer_token_seconds": 12.65
+        "mean_time_to_first_token_seconds": 13.39,
+        "mean_time_to_first_answer_token_seconds": 13.39
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19772,9 +19995,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 111,
-        "mean_time_to_first_token_seconds": 2.09,
-        "mean_time_to_first_answer_token_seconds": 36.4
+        "mean_output_tokens_per_second": 107,
+        "mean_time_to_first_token_seconds": 2.36,
+        "mean_time_to_first_answer_token_seconds": 37.61
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19820,9 +20043,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 113,
-        "mean_time_to_first_token_seconds": 12.61,
-        "mean_time_to_first_answer_token_seconds": 12.61
+        "mean_output_tokens_per_second": 114,
+        "mean_time_to_first_token_seconds": 12.53,
+        "mean_time_to_first_answer_token_seconds": 12.53
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19839,7 +20062,7 @@
         "slug": "meta"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 35,
+        "artificial_analysis_intelligence_index": 36,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 46,
@@ -19850,9 +20073,9 @@
         "artificial_analysis_economics_index": 45
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 61.38,
+        "total_cost": 64.45,
         "cost_per_task": {
-          "total_cost": 0.0733
+          "total_cost": 0.08
         }
       },
       "pricing": {
@@ -19868,9 +20091,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 303,
-        "mean_time_to_first_token_seconds": 9.41,
-        "mean_time_to_first_answer_token_seconds": 9.41
+        "mean_output_tokens_per_second": 297,
+        "mean_time_to_first_token_seconds": 8.75,
+        "mean_time_to_first_answer_token_seconds": 8.75
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19898,9 +20121,9 @@
         "artificial_analysis_economics_index": 50
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 732.63,
+        "total_cost": 754.8,
         "cost_per_task": {
-          "total_cost": 0.9
+          "total_cost": 0.95
         }
       },
       "pricing": {
@@ -19916,9 +20139,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 206,
-        "mean_time_to_first_token_seconds": 9.74,
-        "mean_time_to_first_answer_token_seconds": 9.74
+        "mean_output_tokens_per_second": 201,
+        "mean_time_to_first_token_seconds": 9.7,
+        "mean_time_to_first_answer_token_seconds": 9.7
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19935,7 +20158,7 @@
         "slug": "minimax"
       },
       "evaluations": {
-        "artificial_analysis_intelligence_index": 37,
+        "artificial_analysis_intelligence_index": 38,
         "artificial_analysis_coding_index": null,
         "artificial_analysis_agentic_index": null,
         "artificial_analysis_finance_and_accounting_index": 44,
@@ -19946,9 +20169,9 @@
         "artificial_analysis_economics_index": 42
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 887.9,
+        "total_cost": 717.62,
         "cost_per_task": {
-          "total_cost": 1.49
+          "total_cost": 1.19
         }
       },
       "pricing": {
@@ -19964,9 +20187,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 91,
-        "mean_time_to_first_token_seconds": 1.19,
-        "mean_time_to_first_answer_token_seconds": 27.03
+        "mean_output_tokens_per_second": 92,
+        "mean_time_to_first_token_seconds": 1.2,
+        "mean_time_to_first_answer_token_seconds": 26.22
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -19994,7 +20217,7 @@
         "artificial_analysis_economics_index": 41
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 478.37,
+        "total_cost": 480.42,
         "cost_per_task": {
           "total_cost": 0.69
         }
@@ -20012,9 +20235,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 258,
-        "mean_time_to_first_token_seconds": 0.94,
-        "mean_time_to_first_answer_token_seconds": 22.65
+        "mean_output_tokens_per_second": 260,
+        "mean_time_to_first_token_seconds": 0.91,
+        "mean_time_to_first_answer_token_seconds": 26.8
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -20061,8 +20284,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 112,
-        "mean_time_to_first_token_seconds": 20.28,
-        "mean_time_to_first_answer_token_seconds": 20.28
+        "mean_time_to_first_token_seconds": 21.52,
+        "mean_time_to_first_answer_token_seconds": 21.52
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -20090,9 +20313,9 @@
         "artificial_analysis_economics_index": 50
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 4051.54,
+        "total_cost": 4027.76,
         "cost_per_task": {
-          "total_cost": 6.62
+          "total_cost": 6.57
         }
       },
       "pricing": {
@@ -20108,9 +20331,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 103,
-        "mean_time_to_first_token_seconds": 2.63,
-        "mean_time_to_first_answer_token_seconds": 35.81
+        "mean_output_tokens_per_second": 98,
+        "mean_time_to_first_token_seconds": 2.64,
+        "mean_time_to_first_answer_token_seconds": 44.74
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -20156,9 +20379,9 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 108,
-        "mean_time_to_first_token_seconds": 23.38,
-        "mean_time_to_first_answer_token_seconds": 23.38
+        "mean_output_tokens_per_second": 109,
+        "mean_time_to_first_token_seconds": 22.92,
+        "mean_time_to_first_answer_token_seconds": 22.92
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -20186,9 +20409,9 @@
         "artificial_analysis_economics_index": 53
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 2376.03,
+        "total_cost": 2349.94,
         "cost_per_task": {
-          "total_cost": 3.72
+          "total_cost": 3.65
         }
       },
       "pricing": {
@@ -20205,8 +20428,8 @@
       },
       "performance_v3": {
         "mean_output_tokens_per_second": 85,
-        "mean_time_to_first_token_seconds": 3.76,
-        "mean_time_to_first_answer_token_seconds": 70.84
+        "mean_time_to_first_token_seconds": 2.75,
+        "mean_time_to_first_answer_token_seconds": 69.5
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
@@ -20234,9 +20457,9 @@
         "artificial_analysis_economics_index": 52
       },
       "artificial_analysis_intelligence_index_cost": {
-        "total_cost": 5522.62,
+        "total_cost": 5750.92,
         "cost_per_task": {
-          "total_cost": 7.83
+          "total_cost": 8.32
         }
       },
       "pricing": {
@@ -20252,23 +20475,23 @@
         "median_end_to_end_response_time_seconds": null
       },
       "performance_v3": {
-        "mean_output_tokens_per_second": 107,
-        "mean_time_to_first_token_seconds": 23.45,
-        "mean_time_to_first_answer_token_seconds": 23.45
+        "mean_output_tokens_per_second": 136,
+        "mean_time_to_first_token_seconds": 18.68,
+        "mean_time_to_first_answer_token_seconds": 18.68
       },
       "median_output_tokens_per_second": null,
       "median_time_to_first_token_seconds": null,
       "median_end_to_end_response_time_seconds": null
     }
   },
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Artificial Analysis API",
   "attribution": "Rankings provided by Artificial Analysis (https://artificialanalysis.ai/). Please attribute per their terms.",
-  "count": 110,
+  "count": 111,
   "metadata": {
     "total_models": 826,
-    "compact_entries": 2281,
-    "full_data_entries": 110,
+    "compact_entries": 2306,
+    "full_data_entries": 111,
     "endpoint": "/api/v2/language/models/free",
     "tier": "free",
     "intelligence_index_version": 5.1,
